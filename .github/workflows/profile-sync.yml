@@ -1,14 +1,12 @@
-name: Refresh live profile README
+name: Refresh live profile visuals
 
 on:
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
-    branches:
-      - main
+    branches: [main]
     paths:
-      - "README.md"
       - "scripts/update_profile.py"
       - ".github/workflows/profile-sync.yml"
 
@@ -16,31 +14,29 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-readme-sync
+  group: profile-visual-sync
   cancel-in-progress: true
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out profile repository
-        uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Fetch live GitHub profile data
+      - name: Generate live solar system and language chart
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_profile.py
-      - name: Commit refreshed assets
+      - name: Commit generated visuals
         run: |
-          if git diff --quiet -- README.md assets/solar-system.svg; then
-            echo "Profile is already up to date."
+          if git diff --quiet -- assets/solar-system.svg assets/planets.svg; then
+            echo "Visuals are already current."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/solar-system.svg
-          git commit -m "chore: refresh live profile dashboard"
+          git add assets/solar-system.svg assets/planets.svg
+          git commit -m "chore: refresh live solar system visuals"
           git push
