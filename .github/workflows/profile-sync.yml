@@ -33,14 +33,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_profile.py
-      - name: Commit refreshed profile data
+      - name: Commit refreshed assets
         run: |
-          if git diff --quiet -- README.md; then
-            echo "README is already up to date."
+          if git diff --quiet -- README.md assets/solar-system.svg; then
+            echo "Profile is already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "chore: refresh live profile data"
+          git add README.md assets/solar-system.svg
+          git commit -m "chore: refresh live profile dashboard"
           git push
