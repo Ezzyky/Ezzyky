@@ -110,7 +110,7 @@ def build_live_section():
 
     refreshed = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     lines.extend(['', f'<sub>Synced from GitHub API · Updated {refreshed} · Automatic refresh every 6 hours.</sub>'])
-    return "\\n".join(lines)
+    return "\n".join(lines)
 
 def main():
     with open(README, "r", encoding="utf-8") as file:
@@ -119,11 +119,11 @@ def main():
         raise SystemExit("README is missing the live profile markers.")
     updated = re.sub(
         re.escape(START) + r".*?" + re.escape(END),
-        lambda _: START + "\\n" + build_live_section() + "\\n" + END,
+        lambda _: START + "\n" + build_live_section() + "\n" + END,
         readme,
         flags=re.S,
     )
-    with open(README, "w", encoding="utf-8", newline="\\n") as file:
+    with open(README, "w", encoding="utf-8", newline="\n") as file:
         file.write(updated)
 
 if __name__ == "__main__":
