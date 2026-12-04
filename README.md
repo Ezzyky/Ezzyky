@@ -1,4 +1,6 @@
-<div align="center">
+<div align="center>
+
+<img src="assets/solar-system.svg" alt="Animated solar system representing my developer journey" width="100%"/>
 
 # ABDellah EZZYKY
 
