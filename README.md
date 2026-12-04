@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="assets/solar-system.svg" alt="An animated solar system representing my developer journey" width="100%"/>
-
 # ABDellah EZZYKY
 
 ### Applied Informatics Student · Developer in Progress
 
-*Building, breaking, learning, and turning ideas into code.*
+*Learning by building. Curious about software, data, and cybersecurity.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ezzyky-181717?style=for-the-badge&logo=github)](https://github.com/Ezzyky)
 
@@ -14,9 +12,9 @@
 
 ---
 
-## `> whoami`
+## <code>&gt; whoami</code>
 
-```text
+<pre>
    _____ ______ ______ __   __ __ __ __ __ __
   |  ___|__  / / / / / / /  / // / / // / / /
   | |__   / / / /_/ / / /  / // /_/ // /_/ /
@@ -24,46 +22,30 @@
 
   Name      : Abdellah E.
   Field     : Applied Informatics
-  Focus     : Software Development · Data · Cybersecurity
-  Mindset   : Learn continuously. Build consistently.
-```
+  Interests : Software Engineering · Data · Cybersecurity
+  Motto     : Understand the fundamentals. Build useful things.
+</pre>
 
-I'm a computer science student interested in understanding how software works under the hood. I enjoy solving problems, experimenting with new technologies, and building practical projects while strengthening my fundamentals.
+I'm a computer science student who enjoys problem-solving and learning how software works under the hood. I use projects and coursework to strengthen my programming fundamentals.
 
-## `> current_focus`
+## <code>&gt; live_github_dashboard</code>
 
-- Strengthening **Data Structures & Algorithms**
-- Practicing **C, Python, SQL, and web development**
-- Exploring **software engineering, data, and cybersecurity**
-- Turning coursework into practical projects
+<!-- PROFILE-LIVE:START -->
+_Live profile data will be populated by GitHub Actions on the first run._
+<!-- PROFILE-LIVE:END -->
 
-## `> projects_in_orbit`
-
-| Project | What it is |
-|:--|:--|
-| [MatrixSolver](https://github.com/Ezzyky/MatrixSolver) | A project focused on solving matrix-related problems. |
-| [Gestion_hotel](https://github.com/Ezzyky/Gestion_hotel) | A hotel management application built with PHP and MySQL. |
-| [ZTerminal](https://github.com/Ezzyky/ZTerminal) | A terminal-style project and coding experiment. |
-
-## `> technologies`
+## <code>&gt; toolbox</code>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,python,php,html,css,js,mysql,git,github,vscode&perline=5" alt="Technologies and tools"/>
 </p>
 
-## `> contribution_orbit`
-
-<div align="center">
-  <img src="assets/orbit-log.svg" alt="My GitHub contribution activity" width="100%"/>
-  <sub>Every commit is another step forward.</sub>
-</div>
-
----
+## <code>&gt; find_me</code>
 
 <div align="center">
 
-**「Stay curious. Keep building.」**
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ezzyky)
 
-<sub>Thanks for visiting my corner of the internet ✦</sub>
+**Stay curious. Keep building.**
 
 </div>
