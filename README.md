@@ -1,14 +1,69 @@
 <div align="center">
 
-<img src="assets/solar-system.svg" alt="Solar system: I am the sun, my languages are the planets, my projects are the moons" width="100%"/>
+<img src="assets/solar-system.svg" alt="An animated solar system representing my developer journey" width="100%"/>
 
-*I am the sun; my languages are the planets and my projects are the moons.*
+# ABDellah EZZYKY
 
-<img src="assets/sun.svg" alt="The Sun: abdellah ezzyky" width="100%"/>
-<img src="assets/moons.svg" alt="Moons: MatrixSolver and Gestion_hotel" width="100%"/>
-<img src="assets/planets.svg" alt="Planets: PHP 43%, Python 31%, CSS 25%" width="100%"/>
-<img src="assets/orbit-log.svg" alt="Orbit log: last 26 weeks" width="100%"/>
+### Applied Informatics Student · Developer in Progress
 
-<sub>Solar System · planets are languages, moons are repos, comets are recent pushes</sub>
+*Building, breaking, learning, and turning ideas into code.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-Ezzyky-181717?style=for-the-badge&logo=github)](https://github.com/Ezzyky)
+
+</div>
+
+---
+
+## `> whoami`
+
+```text
+   _____ ______ ______ __   __ __ __ __ __ __
+  |  ___|__  / / / / / / /  / // / / // / / /
+  | |__   / / / /_/ / / /  / // /_/ // /_/ /
+  |___/  /___/\____/ /_/  /_/ \____/ \____/
+
+  Name      : Abdellah E.
+  Field     : Applied Informatics
+  Focus     : Software Development · Data · Cybersecurity
+  Mindset   : Learn continuously. Build consistently.
+```
+
+I'm a computer science student interested in understanding how software works under the hood. I enjoy solving problems, experimenting with new technologies, and building practical projects while strengthening my fundamentals.
+
+## `> current_focus`
+
+- Strengthening **Data Structures & Algorithms**
+- Practicing **C, Python, SQL, and web development**
+- Exploring **software engineering, data, and cybersecurity**
+- Turning coursework into practical projects
+
+## `> projects_in_orbit`
+
+| Project | What it is |
+|:--|:--|
+| [MatrixSolver](https://github.com/Ezzyky/MatrixSolver) | A project focused on solving matrix-related problems. |
+| [Gestion_hotel](https://github.com/Ezzyky/Gestion_hotel) | A hotel management application built with PHP and MySQL. |
+| [ZTerminal](https://github.com/Ezzyky/ZTerminal) | A terminal-style project and coding experiment. |
+
+## `> technologies`
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,python,php,html,css,js,mysql,git,github,vscode&perline=5" alt="Technologies and tools"/>
+</p>
+
+## `> contribution_orbit`
+
+<div align="center">
+  <img src="assets/orbit-log.svg" alt="My GitHub contribution activity" width="100%"/>
+  <sub>Every commit is another step forward.</sub>
+</div>
+
+---
+
+<div align="center">
+
+**「Stay curious. Keep building.」**
+
+<sub>Thanks for visiting my corner of the internet ✦</sub>
 
 </div>
