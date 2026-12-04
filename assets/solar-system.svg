@@ -128,8 +128,7 @@
 <circle cx="499" cy="359" r="1.4" fill="#fff" opacity="0.7"><animate attributeName="opacity" values=".18;.85;.18" dur="7s" repeatCount="indefinite"/></circle>
 <text x="36" y="48" fill="#8b93c9" font-family="monospace" font-size="13" letter-spacing="3">SOLAR SYSTEM · @EZZYKY</text>
 <text x="36" y="91" fill="#f3f5ff" font-family="Arial,sans-serif" font-size="29" font-weight="700">abdellah ezzyky</text>
-<text x="36" y="119" fill="#aeb8d8" font-family="Arial,sans-serif" font-size="14">A fool praises the 10-step plan; a sage praises the 1-step nap.
-</text>
+<text x="36" y="119" fill="#aeb8d8" font-family="Arial,sans-serif" font-size="14">A fool praises the 10-step plan; a sage praises the 1-step nap.</text>
 <text x="36" y="148" fill="#8b93c9" font-family="monospace" font-size="12">3 followers  ·  4 repositories  ·  ★ 1 stars</text>
 <g fill="none" stroke="#6f7bd9" stroke-opacity=".22" stroke-dasharray="3 7">
 <ellipse cx="500" cy="270" rx="115" ry="53"/><ellipse cx="500" cy="270" rx="205" ry="91"/>
@@ -164,5 +163,5 @@
 <path d="M250 420 l28 -17" stroke="#aab8e8" stroke-opacity=".65"/>
 <text x="284" y="400" text-anchor="start" fill="#cbd5f5" font-family="monospace" font-size="11">MatrixSolver</text>
 <text x="36" y="504" fill="#6c74a8" font-family="monospace" font-size="11">PLANETS = LANGUAGES  ·  MOONS = PROJECTS  ·  COMETS = RECENT PUSHES</text>
-<text x="964" y="504" text-anchor="end" fill="#6c74a8" font-family="monospace" font-size="10">SYNCED 2026-12-04 15:16 UTC</text>
+<text x="964" y="504" text-anchor="end" fill="#6c74a8" font-family="monospace" font-size="10">SYNCED 2026-12-04 15:25 UTC</text>
 </svg>

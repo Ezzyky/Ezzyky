@@ -38,7 +38,8 @@ def make_solar(profile, repos, languages):
     )[:4]
     avatar = safe(profile.get("avatar_url", ""))
     name = safe(profile.get("name") or USER)
-    bio = safe((profile.get("bio") or "Applied Informatics · Building things one commit at a time")[:86])
+    raw_bio = " ".join(str(profile.get("bio") or "").split())
+    bio = safe((raw_bio or "Applied Informatics · Building things one commit at a time")[:86])
     stars = sum(r.get("stargazers_count", 0) for r in repos)
     out = [
         '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="title desc">',
@@ -101,6 +102,12 @@ def make_planets(languages):
     out = ['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">',
            '<rect width="900" height="220" rx="16" fill="#0b0e26"/>',
            '<text x="30" y="34" font-size="11" letter-spacing="3" fill="#8b93c9">PLANETS · LANGUAGE DISTRIBUTION</text>']
+    if not rows:
+        out += [
+            '<text x="450" y="112" text-anchor="middle" font-size="14" fill="#aeb8d8">No public language data available yet</text>',
+        ]
+        out.append("</svg>")
+        return "\n".join(out)
     for i, (lang, amount) in enumerate(rows):
         pct = amount / total * 100
         y = 72 + i * 38
@@ -131,9 +138,9 @@ def main():
         except Exception as error:
             print(f"Language data skipped for {repo['name']}: {error}")
     os.makedirs("assets", exist_ok=True)
-    with open("assets/solar-system.svg", "w", encoding="utf-8") as f:
+    with open("assets/solar-system.svg", "w", encoding="utf-8", newline="\n") as f:
         f.write(make_solar(profile, repos, languages))
-    with open("assets/planets.svg", "w", encoding="utf-8") as f:
+    with open("assets/planets.svg", "w", encoding="utf-8", newline="\n") as f:
         f.write(make_planets(languages))
     print(f"Updated solar system and language chart from {len(owned)} public repositories.")
 

@@ -8,9 +8,9 @@
 
 # abdellah ezzyky
 
-**Applied Informatics student · Developer in progress**
+**Applied Informatics Student · Software Developer**
 
-*A fool praises the 10-step plan; a sage praises the 1-step nap.*
+*Building practical software, one commit at a time.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ezzyky-11172b?style=for-the-badge&logo=github)](https://github.com/Ezzyky)
 [![Followers](https://img.shields.io/github/followers/Ezzyky?style=for-the-badge&color=5969a8&labelColor=11172b)](https://github.com/Ezzyky?tab=followers)
@@ -20,29 +20,42 @@
 
 ---
 
-<table>
-<tr>
-<td width="58%" valign="top">
+## ☀️ ABOUT
 
-### ☀️ THE SUN · WHO I AM
+I'm an Applied Informatics student focused on building reliable, understandable software. I enjoy turning coursework and ideas into complete projects, then improving them through testing, refactoring, and feedback.
 
-I'm an Applied Informatics student interested in programming, problem-solving, and building useful software.
+- **Currently:** developing [Gestion_hotel](https://github.com/Ezzyky/Gestion_hotel)
+- **Core interests:** algorithms, data structures, web development, and databases
+- **Working with:** C, Python, PHP, SQL, HTML, and CSS
+- **Working style:** learn the concept, build it, test it, improve it
 
-- **Currently building:** Gestion_hotel
-- **Exploring:** C, Python, PHP, SQL
-- **Learning:** algorithms, data structures, and software design
-- **Approach:** learn the concept, build it, improve it.
+---
 
-</td>
-<td width="42%" valign="top" align="center">
+## 🧰 TOOLKIT
 
-### 📡 LIVE TELEMETRY
+<p>
+  <img src="https://img.shields.io/badge/C-11172b?style=for-the-badge&logo=c&logoColor=9aa3d8" alt="C"/>
+  <img src="https://img.shields.io/badge/Python-11172b?style=for-the-badge&logo=python&logoColor=ffd43b" alt="Python"/>
+  <img src="https://img.shields.io/badge/PHP-11172b?style=for-the-badge&logo=php&logoColor=777bb4" alt="PHP"/>
+  <img src="https://img.shields.io/badge/SQL-11172b?style=for-the-badge&logo=mysql&logoColor=4479a1" alt="SQL"/>
+  <img src="https://img.shields.io/badge/HTML-11172b?style=for-the-badge&logo=html5&logoColor=e34f26" alt="HTML"/>
+  <img src="https://img.shields.io/badge/CSS-11172b?style=for-the-badge&logo=css&logoColor=1572b6" alt="CSS"/>
+  <img src="https://img.shields.io/badge/Git-11172b?style=for-the-badge&logo=git&logoColor=f05032" alt="Git"/>
+</p>
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Ezzyky&show_icons=true&hide_border=true&bg_color=0b1020&title_color=f5cf76&text_color=dce5ff&icon_color=8b9cff)
+---
 
-</td>
-</tr>
-</table>
+## 📡 LIVE TELEMETRY
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Ezzyky&show_icons=true&hide_border=true&theme=transparent&title_color=f5cf76&text_color=dce5ff&icon_color=8b9cff)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ezzyky&layout=compact&hide_border=true&theme=transparent&title_color=f5cf76&text_color=dce5ff)
+
+</div>
+
+---
 
 ## 🌙 MOONS · PROJECT CONSTELLATION
 
@@ -54,7 +67,7 @@ I'm an Applied Informatics student interested in programming, problem-solving, a
 
 A command-line matrix calculator that shows the steps behind its calculations.
 
-**Python** · Linear algebra
+`Python` · `Linear algebra` · `CLI`
 
 </td>
 <td width="50%" valign="top">
@@ -63,7 +76,7 @@ A command-line matrix calculator that shows the steps behind its calculations.
 
 A hotel management application built with PHP and MySQL.
 
-**PHP** · **MySQL** · **PDO**
+`PHP` · `MySQL` · `PDO` · `Web application`
 
 </td>
 </tr>
@@ -74,16 +87,22 @@ A hotel management application built with PHP and MySQL.
 
 A terminal-oriented project exploring command-line workflows.
 
+`Terminal` · `Developer tools`
+
 </td>
 <td width="50%" valign="top">
 
-### [Explore the repository field](https://github.com/Ezzyky?tab=repositories)
+### [Explore all repositories](https://github.com/Ezzyky?tab=repositories)
 
 Coursework, experiments, and new projects from my learning journey.
+
+`C` · `Python` · `PHP` · `SQL`
 
 </td>
 </tr>
 </table>
+
+---
 
 ## 🪐 PLANETARY SYSTEM · LANGUAGE MIX
 
