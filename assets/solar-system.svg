@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="title desc">
-<title id="title">Ezzyky — live developer solar system</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="title desc">
+<title id="title">Ezzyky - live developer solar system</title>
 <desc id="desc">The sun represents Abdellah, orbiting planets represent programming languages, and moons represent active repositories.</desc>
 <defs><radialGradient id="space"><stop stop-color="#111735"/><stop offset="1" stop-color="#050711"/></radialGradient>
 <radialGradient id="sun"><stop stop-color="#fff4bd"/><stop offset=".48" stop-color="#ffc83d"/><stop offset="1" stop-color="#ff9d00"/></radialGradient>
 <filter id="glow"><feGaussianBlur stdDeviation="13" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<clipPath id="avatarClip"><circle cx="500" cy="270" r="37"/></clipPath></defs>
+</defs>
 <rect width="1000" height="540" rx="22" fill="url(#space)"/>
 <circle cx="36" cy="22" r="0.7" fill="#fff" opacity="0.25"><animate attributeName="opacity" values=".18;.85;.18" dur="3s" repeatCount="indefinite"/></circle>
 <circle cx="173" cy="105" r="1" fill="#fff" opacity="0.42"><animate attributeName="opacity" values=".18;.85;.18" dur="4s" repeatCount="indefinite"/></circle>
@@ -126,30 +126,21 @@
 <circle cx="225" cy="193" r="0.7" fill="#fff" opacity="0.25"><animate attributeName="opacity" values=".18;.85;.18" dur="5s" repeatCount="indefinite"/></circle>
 <circle cx="362" cy="276" r="1" fill="#fff" opacity="0.42"><animate attributeName="opacity" values=".18;.85;.18" dur="6s" repeatCount="indefinite"/></circle>
 <circle cx="499" cy="359" r="1.4" fill="#fff" opacity="0.7"><animate attributeName="opacity" values=".18;.85;.18" dur="7s" repeatCount="indefinite"/></circle>
-<text x="36" y="48" fill="#8b93c9" font-family="monospace" font-size="13" letter-spacing="3">SOLAR SYSTEM · @EZZYKY</text>
+<text x="36" y="48" fill="#8b93c9" font-family="monospace" font-size="13" letter-spacing="3">SOLAR SYSTEM - @EZZYKY</text>
 <text x="36" y="91" fill="#f3f5ff" font-family="Arial,sans-serif" font-size="29" font-weight="700">abdellah ezzyky</text>
 <text x="36" y="119" fill="#aeb8d8" font-family="Arial,sans-serif" font-size="14">A fool praises the 10-step plan; a sage praises the 1-step nap.</text>
-<text x="36" y="148" fill="#8b93c9" font-family="monospace" font-size="12">3 followers  ·  4 repositories  ·  ★ 1 stars</text>
+<text x="36" y="148" fill="#8b93c9" font-family="monospace" font-size="12">3 followers  |  4 repositories  |  1 stars</text>
 <g fill="none" stroke="#6f7bd9" stroke-opacity=".22" stroke-dasharray="3 7">
 <ellipse cx="500" cy="270" rx="115" ry="53"/><ellipse cx="500" cy="270" rx="205" ry="91"/>
 <ellipse cx="500" cy="270" rx="300" ry="132"/><ellipse cx="500" cy="270" rx="405" ry="178"/></g>
-<circle cx="500" cy="270" r="65" fill="#ffc83d" opacity=".15" filter="url(#glow)"/>
+<circle cx="500" cy="270" r="65" fill="#ffc83d" opacity=".15" filter="url(#glow)"><animate attributeName="opacity" values=".10;.22;.10" dur="4s" repeatCount="indefinite"/></circle>
 <circle cx="500" cy="270" r="43" fill="url(#sun)" filter="url(#glow)"/>
 <circle cx="500" cy="270" r="37" fill="#16162b" stroke="#ffd35c" stroke-width="3"/>
-<image x="463" y="233" width="74" height="74" xlink:href="https://avatars.githubusercontent.com/u/264697935?v=4" clip-path="url(#avatarClip)"/>
+<text x="500" y="278" text-anchor="middle" fill="#fff4bd" font-family="Arial,sans-serif" font-size="22" font-weight="700">AE</text>
 <text x="500" y="328" text-anchor="middle" fill="#ffd98b" font-family="monospace" font-size="11" letter-spacing="2">THE SUN</text>
-<circle cx="390" cy="230" r="18" fill="#7c8cff" opacity=".13"/>
-<circle cx="390" cy="230" r="10" fill="#7c8cff" stroke="#fff" stroke-opacity=".5"/>
-<text x="390" y="259" text-anchor="middle" fill="#e4e9ff" font-family="monospace" font-size="12">PHP</text>
-<text x="390" y="274" text-anchor="middle" fill="#9da9ce" font-family="monospace" font-size="10">43.4%</text>
-<circle cx="610" cy="230" r="20" fill="#4fb3e8" opacity=".13"/>
-<circle cx="610" cy="230" r="12" fill="#4fb3e8" stroke="#fff" stroke-opacity=".5"/>
-<text x="610" y="259" text-anchor="middle" fill="#e4e9ff" font-family="monospace" font-size="12">Python</text>
-<text x="610" y="274" text-anchor="middle" fill="#9da9ce" font-family="monospace" font-size="10">31.4%</text>
-<circle cx="420" cy="365" r="22" fill="#c58be8" opacity=".13"/>
-<circle cx="420" cy="365" r="14" fill="#c58be8" stroke="#fff" stroke-opacity=".5"/>
-<text x="420" y="394" text-anchor="middle" fill="#e4e9ff" font-family="monospace" font-size="12">CSS</text>
-<text x="420" y="409" text-anchor="middle" fill="#9da9ce" font-family="monospace" font-size="10">25.3%</text>
+<g transform="translate(615 270)"><g><animateMotion path="M 0 0 A 115 53 0 1 1 -230 0 A 115 53 0 1 1 0 0" dur="22s" repeatCount="indefinite"/><circle cx="0" cy="0" r="18" fill="#7c8cff" opacity=".13"/><circle cx="0" cy="0" r="10" fill="#7c8cff" stroke="#fff" stroke-opacity=".5"/><text x="0" y="29" text-anchor="middle" fill="#e4e9ff" font-family="monospace" font-size="12">PHP</text><text x="0" y="44" text-anchor="middle" fill="#9da9ce" font-family="monospace" font-size="10">43.4%</text></g></g>
+<g transform="translate(705 270)"><g><animateMotion path="M 0 0 A 205 91 0 1 1 -410 0 A 205 91 0 1 1 0 0" dur="34s" repeatCount="indefinite"/><circle cx="0" cy="0" r="20" fill="#4fb3e8" opacity=".13"/><circle cx="0" cy="0" r="12" fill="#4fb3e8" stroke="#fff" stroke-opacity=".5"/><text x="0" y="29" text-anchor="middle" fill="#e4e9ff" font-family="monospace" font-size="12">Python</text><text x="0" y="44" text-anchor="middle" fill="#9da9ce" font-family="monospace" font-size="10">31.4%</text></g></g>
+<g transform="translate(800 270)"><g><animateMotion path="M 0 0 A 300 132 0 1 1 -600 0 A 300 132 0 1 1 0 0" dur="46s" repeatCount="indefinite"/><circle cx="0" cy="0" r="22" fill="#c58be8" opacity=".13"/><circle cx="0" cy="0" r="14" fill="#c58be8" stroke="#fff" stroke-opacity=".5"/><text x="0" y="29" text-anchor="middle" fill="#e4e9ff" font-family="monospace" font-size="12">CSS</text><text x="0" y="44" text-anchor="middle" fill="#9da9ce" font-family="monospace" font-size="10">25.3%</text></g></g>
 <circle cx="160" cy="245" r="5" fill="#b7c5ff" opacity=".2"/>
 <circle cx="160" cy="245" r="3" fill="#cbd5ff"/>
 <path d="M160 245 l28 -17" stroke="#aab8e8" stroke-opacity=".65"/>
@@ -162,6 +153,6 @@
 <circle cx="250" cy="420" r="3" fill="#cbd5ff"/>
 <path d="M250 420 l28 -17" stroke="#aab8e8" stroke-opacity=".65"/>
 <text x="284" y="400" text-anchor="start" fill="#cbd5f5" font-family="monospace" font-size="11">MatrixSolver</text>
-<text x="36" y="504" fill="#6c74a8" font-family="monospace" font-size="11">PLANETS = LANGUAGES  ·  MOONS = PROJECTS  ·  COMETS = RECENT PUSHES</text>
-<text x="964" y="504" text-anchor="end" fill="#6c74a8" font-family="monospace" font-size="10">SYNCED 2026-12-04 15:25 UTC</text>
+<text x="36" y="504" fill="#6c74a8" font-family="monospace" font-size="11">PLANETS = LANGUAGES  |  MOONS = PROJECTS  |  COMETS = RECENT PUSHES</text>
+<text x="964" y="504" text-anchor="end" fill="#6c74a8" font-family="monospace" font-size="10">SYNCED 2026-12-04 15:30 UTC</text>
 </svg>

@@ -27,7 +27,8 @@ def get(path):
         return json.load(response)
 
 def safe(value):
-    return escape(str(value or ""), quote=True)
+    escaped = escape(str(value or ""), quote=True)
+    return escaped.encode("ascii", "xmlcharrefreplace").decode("ascii")
 
 def make_solar(profile, repos, languages):
     total = sum(languages.values()) or 1
@@ -36,19 +37,20 @@ def make_solar(profile, repos, languages):
         [r for r in repos if not r.get("fork") and r["name"] != USER],
         key=lambda r: r.get("pushed_at") or "", reverse=True
     )[:4]
-    avatar = safe(profile.get("avatar_url", ""))
-    name = safe(profile.get("name") or USER)
+    raw_name = str(profile.get("name") or USER).strip() or USER
+    name = safe(raw_name)
+    initials = safe("".join(part[0] for part in raw_name.split()[:2]).upper() or USER[:2].upper())
     raw_bio = " ".join(str(profile.get("bio") or "").split())
-    bio = safe((raw_bio or "Applied Informatics · Building things one commit at a time")[:86])
+    bio = safe((raw_bio or "Applied Informatics - Building things one commit at a time")[:86])
     stars = sum(r.get("stargazers_count", 0) for r in repos)
     out = [
-        '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="title desc">',
-        '<title id="title">Ezzyky — live developer solar system</title>',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="title desc">',
+        '<title id="title">Ezzyky - live developer solar system</title>',
         '<desc id="desc">The sun represents Abdellah, orbiting planets represent programming languages, and moons represent active repositories.</desc>',
         '<defs><radialGradient id="space"><stop stop-color="#111735"/><stop offset="1" stop-color="#050711"/></radialGradient>',
         '<radialGradient id="sun"><stop stop-color="#fff4bd"/><stop offset=".48" stop-color="#ffc83d"/><stop offset="1" stop-color="#ff9d00"/></radialGradient>',
         '<filter id="glow"><feGaussianBlur stdDeviation="13" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>',
-        '<clipPath id="avatarClip"><circle cx="500" cy="270" r="37"/></clipPath></defs>',
+        '</defs>',
         '<rect width="1000" height="540" rx="22" fill="url(#space)"/>'
     ]
     for i in range(120):
@@ -57,29 +59,34 @@ def make_solar(profile, repos, languages):
         opacity = [.25, .42, .7][i % 3]
         out.append(f'<circle cx="{x}" cy="{y}" r="{radius}" fill="#fff" opacity="{opacity}"><animate attributeName="opacity" values=".18;.85;.18" dur="{3 + i % 5}s" repeatCount="indefinite"/></circle>')
     out += [
-        '<text x="36" y="48" fill="#8b93c9" font-family="monospace" font-size="13" letter-spacing="3">SOLAR SYSTEM · @EZZYKY</text>',
+        '<text x="36" y="48" fill="#8b93c9" font-family="monospace" font-size="13" letter-spacing="3">SOLAR SYSTEM - @EZZYKY</text>',
         f'<text x="36" y="91" fill="#f3f5ff" font-family="Arial,sans-serif" font-size="29" font-weight="700">{name}</text>',
         f'<text x="36" y="119" fill="#aeb8d8" font-family="Arial,sans-serif" font-size="14">{bio}</text>',
-        f'<text x="36" y="148" fill="#8b93c9" font-family="monospace" font-size="12">{profile.get("followers",0)} followers  ·  {profile.get("public_repos",0)} repositories  ·  ★ {stars} stars</text>',
+        f'<text x="36" y="148" fill="#8b93c9" font-family="monospace" font-size="12">{profile.get("followers",0)} followers  |  {profile.get("public_repos",0)} repositories  |  {stars} stars</text>',
         '<g fill="none" stroke="#6f7bd9" stroke-opacity=".22" stroke-dasharray="3 7">',
         '<ellipse cx="500" cy="270" rx="115" ry="53"/><ellipse cx="500" cy="270" rx="205" ry="91"/>',
         '<ellipse cx="500" cy="270" rx="300" ry="132"/><ellipse cx="500" cy="270" rx="405" ry="178"/></g>',
-        '<circle cx="500" cy="270" r="65" fill="#ffc83d" opacity=".15" filter="url(#glow)"/>',
+        '<circle cx="500" cy="270" r="65" fill="#ffc83d" opacity=".15" filter="url(#glow)"><animate attributeName="opacity" values=".10;.22;.10" dur="4s" repeatCount="indefinite"/></circle>',
         '<circle cx="500" cy="270" r="43" fill="url(#sun)" filter="url(#glow)"/>',
         '<circle cx="500" cy="270" r="37" fill="#16162b" stroke="#ffd35c" stroke-width="3"/>',
-        f'<image x="463" y="233" width="74" height="74" xlink:href="{avatar}" clip-path="url(#avatarClip)"/>',
+        f'<text x="500" y="278" text-anchor="middle" fill="#fff4bd" font-family="Arial,sans-serif" font-size="22" font-weight="700">{initials}</text>',
         '<text x="500" y="328" text-anchor="middle" fill="#ffd98b" font-family="monospace" font-size="11" letter-spacing="2">THE SUN</text>',
     ]
-    planet_points = [(390, 230), (610, 230), (420, 365), (580, 365)]
+    orbit_tracks = [(115, 53), (205, 91), (300, 132), (405, 178)]
     for i, (lang, amount) in enumerate(langs):
-        x, y = planet_points[i]
+        rx, ry = orbit_tracks[i]
         pct = amount / total * 100
         color = COLORS.get(lang, "#9aa3d8")
         radius = 10 + (i % 3) * 2
-        out.append(f'<circle cx="{x}" cy="{y}" r="{radius+8}" fill="{color}" opacity=".13"/>')
-        out.append(f'<circle cx="{x}" cy="{y}" r="{radius}" fill="{color}" stroke="#fff" stroke-opacity=".5"/>')
-        out.append(f'<text x="{x}" y="{y+29}" text-anchor="middle" fill="#e4e9ff" font-family="monospace" font-size="12">{safe(lang)}</text>')
-        out.append(f'<text x="{x}" y="{y+44}" text-anchor="middle" fill="#9da9ce" font-family="monospace" font-size="10">{pct:.1f}%</text>')
+        start_x = 500 + rx
+        duration = 22 + i * 12
+        out.append(
+            f'<g transform="translate({start_x} 270)"><g><animateMotion path="M 0 0 A {rx} {ry} 0 1 1 {-2 * rx} 0 A {rx} {ry} 0 1 1 0 0" dur="{duration}s" repeatCount="indefinite"/>'
+            f'<circle cx="0" cy="0" r="{radius+8}" fill="{color}" opacity=".13"/>'
+            f'<circle cx="0" cy="0" r="{radius}" fill="{color}" stroke="#fff" stroke-opacity=".5"/>'
+            f'<text x="0" y="29" text-anchor="middle" fill="#e4e9ff" font-family="monospace" font-size="12">{safe(lang)}</text>'
+            f'<text x="0" y="44" text-anchor="middle" fill="#9da9ce" font-family="monospace" font-size="10">{pct:.1f}%</text></g></g>'
+        )
     # Project moons on the outer orbit: short labels stay readable and do not overlap the sun.
     moon_points = [(160, 245), (830, 245), (250, 420), (750, 420)]
     for i, repo in enumerate(projects):
@@ -90,7 +97,7 @@ def make_solar(profile, repos, languages):
         out.append(f'<path d="M{x} {y} l{(-1 if x > 500 else 1)*28} -17" stroke="#aab8e8" stroke-opacity=".65"/>')
         out.append(f'<text x="{x + (-1 if x > 500 else 1)*34}" y="{y-20}" text-anchor="{"end" if x>500 else "start"}" fill="#cbd5f5" font-family="monospace" font-size="11">{title}</text>')
     out += [
-        '<text x="36" y="504" fill="#6c74a8" font-family="monospace" font-size="11">PLANETS = LANGUAGES  ·  MOONS = PROJECTS  ·  COMETS = RECENT PUSHES</text>',
+        '<text x="36" y="504" fill="#6c74a8" font-family="monospace" font-size="11">PLANETS = LANGUAGES  |  MOONS = PROJECTS  |  COMETS = RECENT PUSHES</text>',
         f'<text x="964" y="504" text-anchor="end" fill="#6c74a8" font-family="monospace" font-size="10">SYNCED {datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")}</text>',
         '</svg>'
     ]
@@ -101,7 +108,7 @@ def make_planets(languages):
     rows = sorted(languages.items(), key=lambda x: x[1], reverse=True)[:4]
     out = ['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">',
            '<rect width="900" height="220" rx="16" fill="#0b0e26"/>',
-           '<text x="30" y="34" font-size="11" letter-spacing="3" fill="#8b93c9">PLANETS · LANGUAGE DISTRIBUTION</text>']
+           '<text x="30" y="34" font-size="11" letter-spacing="3" fill="#8b93c9">PLANETS - LANGUAGE DISTRIBUTION</text>']
     if not rows:
         out += [
             '<text x="450" y="112" text-anchor="middle" font-size="14" fill="#aeb8d8">No public language data available yet</text>',

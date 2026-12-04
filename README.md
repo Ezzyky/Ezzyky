@@ -2,13 +2,13 @@
 
 <img src="assets/solar-system.svg" alt="Ezzyky's live developer solar system" width="100%"/>
 
-<sub><b>THE DEVELOPER IS THE SUN · LANGUAGES ARE PLANETS · PROJECTS ARE MOONS</b></sub>
+<sub><b>THE DEVELOPER IS THE SUN - LANGUAGES ARE PLANETS - PROJECTS ARE MOONS</b></sub>
 
 <br/>
 
 # abdellah ezzyky
 
-**Applied Informatics Student · Software Developer**
+**Applied Informatics Student - Software Developer**
 
 *Building practical software, one commit at a time.*
 
@@ -20,7 +20,7 @@
 
 ---
 
-## ☀️ ABOUT
+## ABOUT
 
 I'm an Applied Informatics student focused on building reliable, understandable software. I enjoy turning coursework and ideas into complete projects, then improving them through testing, refactoring, and feedback.
 
@@ -31,7 +31,7 @@ I'm an Applied Informatics student focused on building reliable, understandable 
 
 ---
 
-## 🧰 TOOLKIT
+## TOOLKIT
 
 <p>
   <img src="https://img.shields.io/badge/C-11172b?style=for-the-badge&logo=c&logoColor=9aa3d8" alt="C"/>
@@ -45,7 +45,7 @@ I'm an Applied Informatics student focused on building reliable, understandable 
 
 ---
 
-## 📡 LIVE TELEMETRY
+## LIVE TELEMETRY
 
 <div align="center">
 
@@ -57,7 +57,7 @@ I'm an Applied Informatics student focused on building reliable, understandable 
 
 ---
 
-## 🌙 MOONS · PROJECT CONSTELLATION
+## MOONS - PROJECT CONSTELLATION
 
 <table>
 <tr>
@@ -67,7 +67,7 @@ I'm an Applied Informatics student focused on building reliable, understandable 
 
 A command-line matrix calculator that shows the steps behind its calculations.
 
-`Python` · `Linear algebra` · `CLI`
+`Python` - `Linear algebra` - `CLI`
 
 </td>
 <td width="50%" valign="top">
@@ -76,7 +76,7 @@ A command-line matrix calculator that shows the steps behind its calculations.
 
 A hotel management application built with PHP and MySQL.
 
-`PHP` · `MySQL` · `PDO` · `Web application`
+`PHP` - `MySQL` - `PDO` - `Web application`
 
 </td>
 </tr>
@@ -87,7 +87,7 @@ A hotel management application built with PHP and MySQL.
 
 A terminal-oriented project exploring command-line workflows.
 
-`Terminal` · `Developer tools`
+`Terminal` - `Developer tools`
 
 </td>
 <td width="50%" valign="top">
@@ -96,7 +96,7 @@ A terminal-oriented project exploring command-line workflows.
 
 Coursework, experiments, and new projects from my learning journey.
 
-`C` · `Python` · `PHP` · `SQL`
+`C` - `Python` - `PHP` - `SQL`
 
 </td>
 </tr>
@@ -104,7 +104,7 @@ Coursework, experiments, and new projects from my learning journey.
 
 ---
 
-## 🪐 PLANETARY SYSTEM · LANGUAGE MIX
+## PLANETARY SYSTEM - LANGUAGE MIX
 
 <div align="center">
 
@@ -114,7 +114,7 @@ Coursework, experiments, and new projects from my learning journey.
 
 </div>
 
-## ☄️ ORBIT LOG · CONTRIBUTION ACTIVITY
+## ORBIT LOG - CONTRIBUTION ACTIVITY
 
 <div align="center">
 
@@ -130,6 +130,6 @@ Coursework, experiments, and new projects from my learning journey.
 
 **ONE COMMIT AT A TIME. ONE ORBIT AT A TIME.**
 
-<sub>Built with curiosity · Powered by coffee · Updated by GitHub Actions every 6 hours</sub>
+<sub>Built with curiosity - Powered by coffee - Updated by GitHub Actions every 6 hours</sub>
 
 </div>
