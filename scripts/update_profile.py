@@ -31,19 +31,18 @@ def safe_cell(value):
     return str(value or "").replace("|", "\\|").replace("\r", " ").replace("\n", " ").strip()
 
 def event_label(event):
-    kind = event.get("type", "").replace("Event", "")
     labels = {
-        "Push": "Pushed code to",
-        "Create": "Created something in",
-        "PullRequest": "Worked on a pull request in",
-        "Issues": "Updated an issue in",
-        "IssueComment": "Commented in",
-        "Watch": "Starred",
-        "Fork": "Forked",
-        "Release": "Published a release in",
-        "Public": "Made public",
+        "PushEvent": "Pushed code",
+        "CreateEvent": "Created something",
+        "PullRequestEvent": "Worked on a pull request",
+        "IssuesEvent": "Updated an issue",
+        "IssueCommentEvent": "Commented",
+        "WatchEvent": "Starred",
+        "ForkEvent": "Forked",
+        "ReleaseEvent": "Published a release",
+        "PublicEvent": "Made public",
     }
-    return labels.get(kind, kind or "Activity in")
+    return labels.get(event.get("type"), "Activity")
 
 def build_live_section():
     profile = api_get(f"/users/{USERNAME}")
@@ -56,70 +55,62 @@ def build_live_section():
     events = api_get(f"/users/{USERNAME}/events/public?per_page=30")
     own_repos = [r for r in repos if not r.get("fork") and r.get("name") != USERNAME]
     stars = sum(r.get("stargazers_count", 0) for r in repos)
-    forks = sum(r.get("forks_count", 0) for r in repos)
     language_counts = Counter(r.get("language") for r in repos if r.get("language"))
-    total_language_repos = sum(language_counts.values())
+    total = sum(language_counts.values())
 
     lines = [
         '<div align="center">',
-        '',
-        f'![Public repositories](https://img.shields.io/badge/Public%20repos-{profile.get("public_repos", 0)}-2563eb?style=for-the-badge&logo=github)',
+        f'![Repositories](https://img.shields.io/badge/Repositories-{profile.get("public_repos", 0)}-2563eb?style=for-the-badge&logo=github)',
         f'![Followers](https://img.shields.io/badge/Followers-{profile.get("followers", 0)}-7c3aed?style=for-the-badge&logo=github)',
-        f'![Stars](https://img.shields.io/badge/Stars%20received-{stars}-eab308?style=for-the-badge&logo=github)',
-        f'![Forks](https://img.shields.io/badge/Forks-{forks}-0f766e?style=for-the-badge&logo=github)',
-        '',
+        f'![Stars](https://img.shields.io/badge/Stars-{stars}-eab308?style=for-the-badge&logo=github)',
         '</div>',
         '',
-        '| Live profile metric | Current value |',
-        '|:--|--:|',
-        f'| Public repositories | {profile.get("public_repos", 0)} |',
-        f'| Followers | {profile.get("followers", 0)} |',
-        f'| Following | {profile.get("following", 0)} |',
-        f'| Stars across public repositories | {stars} |',
-        f'| Forks across public repositories | {forks} |',
-        '',
-        '### Languages across public repositories',
+        '### Languages',
         '',
     ]
-    if language_counts:
-        for language, count in language_counts.most_common(8):
-            pct = count / total_language_repos * 100
+    if language_counts and total:
+        for language, count in language_counts.most_common(6):
+            pct = count / total * 100
             blocks = max(1, round(pct / 5))
             bar = "█" * blocks + "░" * (20 - blocks)
-            lines.append(f'- **{escape(language)}** — {count} repos ({pct:.1f}%) <code>{bar}</code>')
+            lines.append(f'- **{escape(language)}** · {pct:.0f}% <code>{bar}</code>')
     else:
         lines.append('_No public language data available yet._')
 
-    lines.extend(['', '### Recently updated projects', ''])
-    projects = sorted(own_repos, key=lambda r: r.get("pushed_at") or "", reverse=True)[:5]
+    lines.extend(['', '### Latest projects', ''])
+    projects = sorted(own_repos, key=lambda r: r.get("pushed_at") or "", reverse=True)[:4]
     if projects:
-        lines.extend(['| Repository | Main language | Stars | Last push |', '|:--|:--|--:|:--|'])
         for repo in projects:
             name = safe_cell(repo.get("name"))
             url = repo.get("html_url", f"https://github.com/{USERNAME}/{name}")
-            language = safe_cell(repo.get("language")) or "—"
-            pushed = (repo.get("pushed_at") or "")[:10] or "—"
-            lines.append(f'| [{name}]({url}) | {language} | {repo.get("stargazers_count", 0)} | {pushed} |')
+            description = safe_cell(repo.get("description")) or "No description added yet."
+            language = safe_cell(repo.get("language")) or "Other"
+            lines.append(f'- **[{name}]({url})** — {description} <sub>· {language} · ★ {repo.get("stargazers_count", 0)}</sub>')
     else:
         lines.append('_No public projects found yet._')
 
-    lines.extend(['', '### Recent public activity', ''])
+    lines.extend(['', '### Recent activity', ''])
+    seen = set()
     shown = 0
     for event in events:
         repo_name = safe_cell((event.get("repo") or {}).get("name", ""))
         if not repo_name:
             continue
+        key = (event.get("type"), repo_name)
+        if key in seen:
+            continue
+        seen.add(key)
         created = (event.get("created_at") or "")[:10]
-        lines.append(f'- {event_label(event)} **[{repo_name}](https://github.com/{repo_name})** · {created}')
+        lines.append(f'- {event_label(event)} in **[{repo_name}](https://github.com/{repo_name})** · {created}')
         shown += 1
-        if shown == 6:
+        if shown >= 4:
             break
     if not shown:
         lines.append('_No recent public activity returned by GitHub._')
 
     refreshed = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    lines.extend(['', f'<sub>Live data fetched from the GitHub public API · Last refreshed: {refreshed} · Auto-refreshes every 6 hours.</sub>'])
-    return "\n".join(lines)
+    lines.extend(['', f'<sub>Synced from GitHub API · Updated {refreshed} · Automatic refresh every 6 hours.</sub>'])
+    return "\\n".join(lines)
 
 def main():
     with open(README, "r", encoding="utf-8") as file:
@@ -128,11 +119,11 @@ def main():
         raise SystemExit("README is missing the live profile markers.")
     updated = re.sub(
         re.escape(START) + r".*?" + re.escape(END),
-        lambda _: START + "\n" + build_live_section() + "\n" + END,
+        lambda _: START + "\\n" + build_live_section() + "\\n" + END,
         readme,
         flags=re.S,
     )
-    with open(README, "w", encoding="utf-8", newline="\n") as file:
+    with open(README, "w", encoding="utf-8", newline="\\n") as file:
         file.write(updated)
 
 if __name__ == "__main__":
