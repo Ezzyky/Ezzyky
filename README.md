@@ -1,27 +1,50 @@
 <div align="center">
 
-<img src="assets/solar-system.svg" alt="Live animated solar system: languages are planets and repositories are moons" width="100%"/>
+<img src="assets/solar-system.svg" alt="Ezzyky's live developer solar system" width="100%"/>
 
-*I am the sun; my languages are the planets and my projects are the moons.*
+<sub><b>THE DEVELOPER IS THE SUN · LANGUAGES ARE PLANETS · PROJECTS ARE MOONS</b></sub>
+
+<br/>
 
 # abdellah ezzyky
 
-**A fool praises the 10-step plan; a sage praises the 1-step nap.**
+**Applied Informatics student · Developer in progress**
 
-Building **Gestion_hotel** right now · Applied Informatics student
+*A fool praises the 10-step plan; a sage praises the 1-step nap.*
 
-![Followers](https://img.shields.io/github/followers/Ezzyky?style=for-the-badge&logo=github&color=1a1f4a&labelColor=0b0e26)
-![Profile views](https://komarev.com/ghpvc/?username=Ezzyky&style=for-the-badge&color=ffc83d&labelColor=0b0e26)
+[![GitHub](https://img.shields.io/badge/GitHub-Ezzyky-11172b?style=for-the-badge&logo=github)](https://github.com/Ezzyky)
+[![Followers](https://img.shields.io/github/followers/Ezzyky?style=for-the-badge&color=5969a8&labelColor=11172b)](https://github.com/Ezzyky?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=Ezzyky&style=for-the-badge&color=d7ad55&label=VISITORS)](https://github.com/Ezzyky)
 
 </div>
 
 ---
 
-## 🪐 Planets · Languages
+<table>
+<tr>
+<td width="58%" valign="top">
 
-<img src="assets/planets.svg" alt="Live programming language distribution" width="100%"/>
+### ☀️ THE SUN · WHO I AM
 
-## 🌙 Moons · Featured projects
+I'm an Applied Informatics student interested in programming, problem-solving, and building useful software.
+
+- **Currently building:** Gestion_hotel
+- **Exploring:** C, Python, PHP, SQL
+- **Learning:** algorithms, data structures, and software design
+- **Approach:** learn the concept, build it, improve it.
+
+</td>
+<td width="42%" valign="top" align="center">
+
+### 📡 LIVE TELEMETRY
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Ezzyky&show_icons=true&hide_border=true&bg_color=0b1020&title_color=f5cf76&text_color=dce5ff&icon_color=8b9cff)
+
+</td>
+</tr>
+</table>
+
+## 🌙 MOONS · PROJECT CONSTELLATION
 
 <table>
 <tr>
@@ -29,18 +52,18 @@ Building **Gestion_hotel** right now · Applied Informatics student
 
 ### [MatrixSolver](https://github.com/Ezzyky/MatrixSolver)
 
-A CLI matrix calculator that shows its work: Gaussian elimination, arithmetic, and more, one row operation at a time.
+A command-line matrix calculator that shows the steps behind its calculations.
 
-**Python**
+**Python** · Linear algebra
 
 </td>
 <td width="50%" valign="top">
 
 ### [Gestion_hotel](https://github.com/Ezzyky/Gestion_hotel)
 
-Hotel management project in progress, built with PHP and MySQL.
+A hotel management application built with PHP and MySQL.
 
-**PHP · MySQL · PDO**
+**PHP** · **MySQL** · **PDO**
 
 </td>
 </tr>
@@ -49,26 +72,36 @@ Hotel management project in progress, built with PHP and MySQL.
 
 ### [ZTerminal](https://github.com/Ezzyky/ZTerminal)
 
-A terminal-focused project exploring command-line interaction.
+A terminal-oriented project exploring command-line workflows.
 
 </td>
 <td width="50%" valign="top">
 
-### [Explore all repositories](https://github.com/Ezzyky?tab=repositories)
+### [Explore the repository field](https://github.com/Ezzyky?tab=repositories)
 
-Coursework, experiments, and projects I'm building along the way.
+Coursework, experiments, and new projects from my learning journey.
 
 </td>
 </tr>
 </table>
 
-## ☄️ Orbit log · GitHub activity
+## 🪐 PLANETARY SYSTEM · LANGUAGE MIX
 
 <div align="center">
 
-[![GitHub streak](https://streak-stats.demolab.com?user=Ezzyky&theme=midnight-purple&hide_border=true&background=0B0E26)](https://github.com/Ezzyky)
+<img src="assets/planets.svg" alt="Programming language distribution based on GitHub repository code size" width="100%"/>
 
-[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=Ezzyky&theme=tokyo-night&hide_border=true&bg_color=0B0E26&color=e6e9ff&line=7c8cff&point=ffc83d)](https://github.com/Ezzyky)
+<sub>Calculated from GitHub's language byte counts across public, non-fork repositories.</sub>
+
+</div>
+
+## ☄️ ORBIT LOG · CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ezzyky&bg_color=0b1020&color=dce5ff&line=7c8cff&point=f5cf76&area=true&hide_border=true" alt="GitHub contribution activity" width="100%"/>
+
+<img src="https://streak-stats.demolab.com?user=Ezzyky&theme=transparent&hide_border=true&background=0b1020&ring=f5cf76&fire=f5cf76&currStreakLabel=dce5ff" alt="GitHub contribution streak" width="75%"/>
 
 </div>
 
@@ -76,6 +109,8 @@ Coursework, experiments, and projects I'm building along the way.
 
 <div align="center">
 
-*Every commit is another orbit. Keep exploring.* ✦
+**ONE COMMIT AT A TIME. ONE ORBIT AT A TIME.**
+
+<sub>Built with curiosity · Powered by coffee · Updated by GitHub Actions every 6 hours</sub>
 
 </div>
