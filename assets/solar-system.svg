@@ -1,32 +1,153 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
-<title id="title">Ezzyky developer solar system</title>
-<desc id="desc">A glowing sun surrounded by animated planets on orbital paths, representing a developer journey.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1160" viewBox="0 0 1000 1160" role="img" aria-labelledby="title desc">
+<title id="title">Ezzyky live developer solar system</title>
+<desc id="desc">A live GitHub dashboard. The sun is the developer, planets represent programming languages, and moons represent repositories.</desc>
 <defs>
-  <radialGradient id="space"><stop offset="0" stop-color="#111b3b"/><stop offset="1" stop-color="#050811"/></radialGradient>
-  <radialGradient id="sun"><stop offset="0" stop-color="#fff7c2"/><stop offset=".42" stop-color="#ffc857"/><stop offset="1" stop-color="#f97316"/></radialGradient>
-  <filter id="glow"><feGaussianBlur stdDeviation="12" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d1d"/><stop offset="1" stop-color="#111a32"/></linearGradient>
+<radialGradient id="sun"><stop stop-color="#fff8d5"/><stop offset=".55" stop-color="#ffd166"/><stop offset="1" stop-color="#f59e0b"/></radialGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="15" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="avatarClip"><circle cx="875" cy="105" r="48"/></clipPath>
 </defs>
-<rect width="1000" height="330" rx="22" fill="url(#space)"/>
-<g fill="#dbeafe" opacity=".65">
-  <circle cx="70" cy="45" r="1.3"/><circle cx="160" cy="260" r="1"/><circle cx="260" cy="70" r="1.2"/><circle cx="390" cy="285" r="1"/><circle cx="520" cy="36" r="1.2"/><circle cx="650" cy="275" r="1.1"/><circle cx="780" cy="48" r="1"/><circle cx="930" cy="250" r="1.3"/><circle cx="880" cy="90" r=".9"/><circle cx="110" cy="160" r=".8"/><circle cx="720" cy="160" r=".8"/>
+<rect width="1000" height="1160" rx="28" fill="url(#bg)"/>
+<circle cx="41" cy="27" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="178" cy="110" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="315" cy="193" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="452" cy="276" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="589" cy="359" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="726" cy="442" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="863" cy="525" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="20" cy="608" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="157" cy="691" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="294" cy="774" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="431" cy="857" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="568" cy="940" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="705" cy="1023" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="842" cy="1106" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="979" cy="59" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="136" cy="142" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="273" cy="225" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="410" cy="308" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="547" cy="391" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="684" cy="474" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="821" cy="557" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="958" cy="640" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="115" cy="723" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="252" cy="806" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="389" cy="889" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="526" cy="972" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="663" cy="1055" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="800" cy="1138" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="937" cy="91" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="94" cy="174" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="231" cy="257" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="368" cy="340" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="505" cy="423" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="642" cy="506" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="779" cy="589" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="916" cy="672" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="73" cy="755" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="210" cy="838" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="347" cy="921" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="484" cy="1004" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="621" cy="1087" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="758" cy="40" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="895" cy="123" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="52" cy="206" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="189" cy="289" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="326" cy="372" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="463" cy="455" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="600" cy="538" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="737" cy="621" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="874" cy="704" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="31" cy="787" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="168" cy="870" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="305" cy="953" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="442" cy="1036" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="579" cy="1119" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="716" cy="72" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="853" cy="155" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="10" cy="238" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="147" cy="321" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="284" cy="404" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="421" cy="487" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="558" cy="570" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="695" cy="653" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="832" cy="736" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="969" cy="819" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="126" cy="902" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="263" cy="985" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="400" cy="1068" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="537" cy="21" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="674" cy="104" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="811" cy="187" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="948" cy="270" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<circle cx="105" cy="353" r="0.8" fill="#dce6ff" opacity="0.25"/>
+<circle cx="242" cy="436" r="1.1" fill="#dce6ff" opacity="0.42"/>
+<circle cx="379" cy="519" r="1.5" fill="#dce6ff" opacity="0.65"/>
+<rect x="24" y="24" width="952" height="168" rx="18" fill="#090e20" stroke="#202b49"/>
+<text x="54" y="62" fill="#f5cf76" font-size="12" font-weight="700" letter-spacing="3">THE SUN  /  DEVELOPER PROFILE</text>
+<text x="54" y="108" fill="#f4f6ff" font-size="34" font-weight="800" >abdellah ezzyky</text>
+<text x="54" y="140" fill="#b8c4df" font-size="15" font-weight="400" >A fool praises the 10-step plan; a sage praises the 1-step nap.</text>
+<text x="54" y="170" fill="#98a8ca" font-size="13" font-weight="500" letter-spacing=".4">3 followers   ·   4 repositories   ·   ★ 1 stars</text>
+<circle cx="875" cy="105" r="55" fill="#f6cf72" opacity=".22" filter="url(#glow)"/>
+<circle cx="875" cy="105" r="52" fill="none" stroke="#f6cf72" stroke-width="4"/>
+<image x="827" y="57" width="96" height="96" xlink:href="https://avatars.githubusercontent.com/u/264697935?v=4" clip-path="url(#avatarClip)"/>
+<rect x="24" y="214" width="952" height="430" rx="18" fill="#070b18" stroke="#202b49"/>
+<text x="54" y="252" fill="#d5def7" font-size="13" font-weight="700" letter-spacing="2">SOLAR SYSTEM  ·  LIVE REPOSITORY ORBITS</text>
+<g fill="none" stroke="#687ba8" stroke-opacity=".34" stroke-dasharray="4 7">
+<ellipse cx="485" cy="442" rx="125" ry="52"/>
+<ellipse cx="485" cy="442" rx="205" ry="91"/>
+<ellipse cx="485" cy="442" rx="295" ry="132"/>
+<ellipse cx="485" cy="442" rx="395" ry="170"/>
 </g>
-<g fill="none" stroke="#7184bd" stroke-opacity=".28" stroke-width="1.2">
-  <ellipse cx="500" cy="165" rx="95" ry="43"/><ellipse cx="500" cy="165" rx="165" ry="70"/><ellipse cx="500" cy="165" rx="245" ry="101"/><ellipse cx="500" cy="165" rx="330" ry="132"/>
-</g>
-<circle cx="500" cy="165" r="39" fill="#f59e0b" opacity=".2" filter="url(#glow)"/>
-<circle cx="500" cy="165" r="27" fill="url(#sun)" filter="url(#glow)"/>
-<g font-family="Segoe UI,Arial,sans-serif" fill="#eaf0ff">
-  <text x="35" y="48" font-size="13" letter-spacing="4" fill="#8da7e8">EZzyky / DEVELOPER UNIVERSE</text>
-  <text x="35" y="78" font-size="25" font-weight="700">A universe of things I'm learning</text>
-  <text x="35" y="103" font-size="13" fill="#a8b4d4">Code · Curiosity · Consistent progress</text>
-  <text x="500" y="218" font-size="10" text-anchor="middle" fill="#ffd98b" letter-spacing="2">CORE</text>
-  <text x="905" y="300" font-size="10" text-anchor="end" fill="#7184bd">KEEP EXPLORING ✦</text>
-</g>
-<g>
-  <circle cx="595" cy="165" r="8" fill="#60a5fa"><animateTransform attributeName="transform" type="rotate" from="0 500 165" to="360 500 165" dur="12s" repeatCount="indefinite"/></circle>
-  <circle cx="665" cy="165" r="10" fill="#34d399"><animateTransform attributeName="transform" type="rotate" from="0 500 165" to="360 500 165" dur="20s" repeatCount="indefinite"/></circle>
-  <circle cx="745" cy="165" r="12" fill="#c084fc"><animateTransform attributeName="transform" type="rotate" from="0 500 165" to="360 500 165" dur="30s" repeatCount="indefinite"/></circle>
-  <circle cx="830" cy="165" r="15" fill="#fb7185"><animateTransform attributeName="transform" type="rotate" from="0 500 165" to="360 500 165" dur="42s" repeatCount="indefinite"/></circle>
-</g>
+<circle cx="485" cy="442" r="62" fill="#fbbf24" opacity=".17" filter="url(#glow)"/>
+<circle cx="485" cy="442" r="40" fill="url(#sun)" filter="url(#glow)"/>
+<text x="485" y="500" fill="#ffdc8b" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="2">YOU</text>
+<circle cx="610" cy="442" r="12" fill="#777bb4" stroke="#ffffff" stroke-opacity=".45" stroke-width="1.5"/>
+<text x="610" y="476" fill="#e5ebff" font-size="12" font-weight="700" text-anchor="middle">PHP</text>
+<text x="610" y="492" fill="#9eafd2" font-size="11" font-weight="500" text-anchor="middle">43%</text>
+<circle cx="690" cy="442" r="15" fill="#3776ab" stroke="#ffffff" stroke-opacity=".45" stroke-width="1.5"/>
+<ellipse cx="690" cy="442" rx="25" ry="8" fill="none" stroke="#c7d2fe" stroke-opacity=".65" transform="rotate(-18 690 442)"/>
+<text x="690" y="476" fill="#e5ebff" font-size="12" font-weight="700" text-anchor="middle">Python</text>
+<text x="690" y="492" fill="#9eafd2" font-size="11" font-weight="500" text-anchor="middle">31%</text>
+<circle cx="780" cy="442" r="18" fill="#663399" stroke="#ffffff" stroke-opacity=".45" stroke-width="1.5"/>
+<text x="780" y="476" fill="#e5ebff" font-size="12" font-weight="700" text-anchor="middle">CSS</text>
+<text x="780" y="492" fill="#9eafd2" font-size="11" font-weight="500" text-anchor="middle">25%</text>
+<text x="54" y="615" fill="#7f91b8" font-size="11" font-weight="600" letter-spacing="1.5">PLANETS = LANGUAGES   ·   MOONS = PROJECTS</text>
+<rect x="24" y="666" width="952" height="230" rx="18" fill="#090e20" stroke="#202b49"/>
+<text x="54" y="706" fill="#f5cf76" font-size="13" font-weight="700" letter-spacing="2">MOONS  /  PUBLIC PROJECTS</text>
+<rect x="48" y="728" width="438" height="66" rx="12" fill="#101a32" stroke="#253454"/>
+<circle cx="73" cy="753" r="8" fill="#60a5fa"/>
+<text x="94" y="753" fill="#f1f5ff" font-size="15" font-weight="700" >Gestion_hotel</text>
+<text x="94" y="775" fill="#9eafd2" font-size="11" font-weight="400" >No description yet</text>
+<text x="458" y="754" fill="#f5cf76" font-size="11" font-weight="600" text-anchor="end">★ 0</text>
+<text x="458" y="775" fill="#8da2ca" font-size="10" font-weight="500" text-anchor="end">PHP</text>
+<rect x="510" y="728" width="438" height="66" rx="12" fill="#101a32" stroke="#253454"/>
+<circle cx="535" cy="753" r="8" fill="#c084fc"/>
+<text x="556" y="753" fill="#f1f5ff" font-size="15" font-weight="700" >ZTerminal</text>
+<text x="556" y="775" fill="#9eafd2" font-size="11" font-weight="400" >No description yet</text>
+<text x="920" y="754" fill="#f5cf76" font-size="11" font-weight="600" text-anchor="end">★ 0</text>
+<text x="920" y="775" fill="#8da2ca" font-size="10" font-weight="500" text-anchor="end">Python</text>
+<rect x="48" y="806" width="438" height="66" rx="12" fill="#101a32" stroke="#253454"/>
+<circle cx="73" cy="831" r="8" fill="#34d399"/>
+<text x="94" y="831" fill="#f1f5ff" font-size="15" font-weight="700" >MatrixSolver</text>
+<text x="94" y="853" fill="#9eafd2" font-size="11" font-weight="400" >A CLI matrix calculator that shows its work…</text>
+<text x="458" y="832" fill="#f5cf76" font-size="11" font-weight="600" text-anchor="end">★ 1</text>
+<text x="458" y="853" fill="#8da2ca" font-size="10" font-weight="500" text-anchor="end">Python</text>
+<rect x="24" y="918" width="952" height="150" rx="18" fill="#090e20" stroke="#202b49"/>
+<text x="54" y="956" fill="#f5cf76" font-size="13" font-weight="700" letter-spacing="2">LANGUAGE COMPOSITION  /  CODE BYTES</text>
+<text x="54" y="996" fill="#dce5ff" font-size="11" font-weight="600" >PHP</text>
+<rect x="220" y="986" width="620" height="9" rx="5" fill="#222b40"/>
+<rect x="220" y="986" width="268.8" height="9" rx="5" fill="#777bb4"/>
+<text x="920" y="996" fill="#aebcda" font-size="11" font-weight="600" text-anchor="end">43.4%</text>
+<text x="54" y="1015" fill="#dce5ff" font-size="11" font-weight="600" >Python</text>
+<rect x="220" y="1005" width="620" height="9" rx="5" fill="#222b40"/>
+<rect x="220" y="1005" width="194.6" height="9" rx="5" fill="#3776ab"/>
+<text x="920" y="1015" fill="#aebcda" font-size="11" font-weight="600" text-anchor="end">31.4%</text>
+<text x="54" y="1034" fill="#dce5ff" font-size="11" font-weight="600" >CSS</text>
+<rect x="220" y="1024" width="620" height="9" rx="5" fill="#222b40"/>
+<rect x="220" y="1024" width="156.6" height="9" rx="5" fill="#663399"/>
+<text x="920" y="1034" fill="#aebcda" font-size="11" font-weight="600" text-anchor="end">25.3%</text>
+<text x="54" y="1105" fill="#f5cf76" font-size="11" font-weight="700" letter-spacing="2">RECENT SIGNALS</text>
+<text x="220" y="1105" fill="#9eafd2" font-size="11" font-weight="400" >Ezzyky/Gestion_hotel · bollwarm/DataStructuresAlgorithms</text>
+<text x="946" y="1138" fill="#687ba8" font-size="9" font-weight="500" text-anchor="end" letter-spacing="1">SYNCED 2026-12-04 15:12 UTC  ·  AUTO REFRESH 6H</text>
 </svg>
