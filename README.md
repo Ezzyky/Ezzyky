@@ -1,154 +1,111 @@
 <div align="center">
 
-<img src="assets/solar-system.svg" alt="Ezzyky's live developer solar system" width="100%"/>
-
-<sub><b>THE DEVELOPER IS THE SUN · LANGUAGES ARE PLANETS · PROJECTS ARE MOONS</b></sub>
-
-<br/>
-
-```text
-                         .       *          .
-             *                    .              *
-                  .-----------------------.
-              .--'       o         .       '--.
-           .-'       .-----------------.         '-.
-          /          |       .-.       |            \
-     o---+-----------|------( @ )------|-------------+---o
-          \          |       '-'       |            /
-           '-.       '-----------------'         .-'
-              '--.       .      o       .     .--'
-                  '-----------------------'
-             .          *           .           *
-```
-
-<sub><b>ASCII ORBITS - LIVE PLANETS AND STARS ABOVE</b></sub>
-
-<br/>
-
-# abdellah ezzyky
-
-**Applied Informatics Student · Software Developer**
-
-*Building practical software, one commit at a time.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-Ezzyky-11172b?style=for-the-badge&logo=github)](https://github.com/Ezzyky)
-[![Followers](https://img.shields.io/github/followers/Ezzyky?style=for-the-badge&color=5969a8&labelColor=11172b)](https://github.com/Ezzyky?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=Ezzyky&style=for-the-badge&color=d7ad55&label=VISITORS)](https://github.com/Ezzyky)
-
-</div>
-
----
-
-## ☀️ ABOUT
-
-I'm an Applied Informatics student focused on building reliable, understandable software. I enjoy turning coursework and ideas into complete projects, then improving them through testing, refactoring, and feedback.
-
-- **Currently:** developing [Gestion_hotel](https://github.com/Ezzyky/Gestion_hotel)
-- **Core interests:** algorithms, data structures, web development, and databases
-- **Working with:** C, Python, PHP, SQL, HTML, and CSS
-- **Working style:** learn the concept, build it, test it, improve it
-
----
-
-## 🧰 TOOLKIT
-
-<p>
-  <img src="https://img.shields.io/badge/C-11172b?style=for-the-badge&logo=c&logoColor=9aa3d8" alt="C"/>
-  <img src="https://img.shields.io/badge/Python-11172b?style=for-the-badge&logo=python&logoColor=ffd43b" alt="Python"/>
-  <img src="https://img.shields.io/badge/PHP-11172b?style=for-the-badge&logo=php&logoColor=777bb4" alt="PHP"/>
-  <img src="https://img.shields.io/badge/SQL-11172b?style=for-the-badge&logo=mysql&logoColor=4479a1" alt="SQL"/>
-  <img src="https://img.shields.io/badge/HTML-11172b?style=for-the-badge&logo=html5&logoColor=e34f26" alt="HTML"/>
-  <img src="https://img.shields.io/badge/CSS-11172b?style=for-the-badge&logo=css&logoColor=1572b6" alt="CSS"/>
-  <img src="https://img.shields.io/badge/Git-11172b?style=for-the-badge&logo=git&logoColor=f05032" alt="Git"/>
-</p>
-
----
-
-## 📡 LIVE TELEMETRY
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Ezzyky&show_icons=true&hide_border=true&theme=transparent&title_color=f5cf76&text_color=dce5ff&icon_color=8b9cff)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ezzyky&layout=compact&hide_border=true&theme=transparent&title_color=f5cf76&text_color=dce5ff)
-
-</div>
-
----
-
-## 🌙 MOONS · PROJECT CONSTELLATION
-
-<table>
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · ezzyky</sub></p>
+<h1>abdellah ezzyky</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>A fool praises the 10-step plan; a sage praises the 1-step nap.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-### [MatrixSolver](https://github.com/Ezzyky/MatrixSolver)
-
-A command-line matrix calculator that shows the steps behind its calculations.
-
-`Python` · `Linear algebra` · `CLI`
-
+<p><a href="https://github.com/ezzyky">GitHub</a></p>
 </td>
-<td width="50%" valign="top">
-
-### [Gestion_hotel](https://github.com/Ezzyky/Gestion_hotel)
-
-A hotel management application built with PHP and MySQL.
-
-`PHP` · `MySQL` · `PDO` · `Web application`
-
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/264697935?u=5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3&amp;v=4" width="180" alt="abdellah ezzyky GitHub avatar" />
 </td>
 </tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · PHP · Python · CSS</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>4 repositories · 1 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>137 contributions · 25 active days</p></td>
+</tr>
+</table>
 
-### [ZTerminal](https://github.com/Ezzyky/ZTerminal)
+<p><sub>A fool praises the 10-step plan; a sage praises the 1-step nap.</sub></p>
 
-A terminal-oriented project exploring command-line workflows.
+<h2>Proof at a glance</h2>
 
-`Terminal` · `Developer tools`
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>137</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>3</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ezzyky"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="abdellah ezzyky GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&repos=ezzyky%2FMatrixSolver&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&repos=ezzyky%2FMatrixSolver&v=recruiter-projects-1&mode=dark" width="100%" alt="abdellah ezzyky selected projects" />
+</picture>
 </td>
-<td width="50%" valign="top">
-
-### [Explore all repositories](https://github.com/Ezzyky?tab=repositories)
-
-Coursework, experiments, and new projects from my learning journey.
-
-`C` · `Python` · `PHP` · `SQL`
-
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Ezzyky/MatrixSolver">MatrixSolver</a></h3>
+<p>A CLI matrix calculator that shows its work — Gaussian elimination, arithmetic, and more, one row operation at a time.</p>
+<p><sub>Python · ⭐ 1 · 🍴 0</sub></p>
+<p><a href="https://github.com/Ezzyky/MatrixSolver">Read the repository →</a></p>
 </td>
 </tr>
 </table>
 
----
+<table width="100%">
+<tr>
 
-## 🪐 PLANETARY SYSTEM · LANGUAGE MIX
+</tr>
+</table>
 
-<div align="center">
+<h2>Technical toolkit</h2>
 
-<img src="assets/planets.svg" alt="Programming language distribution based on GitHub repository code size" width="100%"/>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="abdellah ezzyky technology stack" />
+</picture>
+</p>
 
-<sub>Calculated from GitHub's language byte counts across public, non-fork repositories.</sub>
+<table width="100%">
+<tr>
+<td width="33%" align="center"><strong>PHP</strong><br /><sub>43% of public code</sub></td>
+<td width="33%" align="center"><strong>Python</strong><br /><sub>31% of public code</sub></td>
+<td width="33%" align="center"><strong>CSS</strong><br /><sub>25% of public code</sub></td>
+</tr>
+</table>
 
-</div>
+<h2>Consistency signal</h2>
 
-## ☄️ ORBIT LOG · CONTRIBUTION ACTIVITY
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="abdellah ezzyky contribution activity" />
+</picture>
+</p>
 
-<div align="center">
+<hr />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ezzyky&bg_color=0b1020&color=dce5ff&line=7c8cff&point=f5cf76&area=true&hide_border=true" alt="GitHub contribution activity" width="100%"/>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/ezzyky">GitHub</a></td>
+</tr>
+</table>
 
-<img src="https://streak-stats.demolab.com?user=Ezzyky&theme=transparent&hide_border=true&background=0b1020&ring=f5cf76&fire=f5cf76&currStreakLabel=dce5ff" alt="GitHub contribution streak" width="75%"/>
-
-</div>
-
----
-
-<div align="center">
-
-**ONE COMMIT AT A TIME. ONE ORBIT AT A TIME.**
-
-<sub>Built with curiosity · Powered by coffee · Updated by GitHub Actions every 6 hours</sub>
-
-</div>
+<p align="center"><sub>abdellah ezzyky · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ezzyky">GitSkins</a></sub></p>
