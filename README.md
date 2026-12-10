@@ -1,78 +1,37 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/264697935?v=4" width="112" alt="Abdellah Ezzyky" />
+# Abdellah Ezzyky · My Developer Universe
 
-# Hi, I'm Abdellah Ezzyky 👋
+**Frontend & full-stack development · Python · Problem solving**
 
-**Developer focused on frontend & full-stack development, Python, and problem solving.**
+<a href="https://github.com/Ezzyky">
+  <img width="100%" src="assets/solar-system.svg" alt="Animated developer solar system: my GitHub avatar as the sun, programming languages as planets, projects as moons, and latest public repository pushes as comets." />
+</a>
 
-I enjoy building practical applications, exploring algorithms, and turning what I learn into working software.
+*I am the sun, my languages are the planets, and my projects are their moons.*
 
-[Explore my repositories](https://github.com/Ezzyky?tab=repositories) · [GitHub profile](https://github.com/Ezzyky)
+<img width="100%" src="assets/planets.svg" alt="Live public profile and project cards, GitHub language distribution, and a 26-week heatmap of authored commits in my own public repositories." />
 
-</div>
-
----
-
-## About me
-
-- 💻 Building web applications and command-line tools.
-- 📚 Developing my skills in programming, algorithms, and software design.
-- 🧮 Interested in linear algebra, computational problem solving, and how software works under the hood.
-- 🌱 Learning by building, experimenting, and improving one project at a time.
-
-## Technical toolkit
-
-| Area | Technologies |
-| :--- | :--- |
-| Frontend | HTML · CSS |
-| Backend & databases | PHP · SQL |
-| Programming & problem solving | Python · C |
-| Tools & workflow | Git · GitHub · Command line |
-
-## Featured projects
-
-### [MatrixSolver](https://github.com/Ezzyky/MatrixSolver)
-
-**Python · CLI · Linear algebra**
-
-An interactive matrix calculator designed to explain the mathematics, not just return an answer.
-
-- Matrix arithmetic, determinants, inverses, and rank.
-- Step-by-step Gaussian elimination and row operations.
-- Session history and exportable calculation reports.
-
-[View project →](https://github.com/Ezzyky/MatrixSolver)
-
-### [Gestion Hôtel](https://github.com/Ezzyky/Gestion_hotel)
-
-**PHP · CSS · SQL**
-
-A web-based hotel management project organized around real-world administrative workflows.
-
-- Authentication and dashboard.
-- Room, client, and reservation management modules.
-- Database schema and reusable utilities.
-
-[View project →](https://github.com/Ezzyky/Gestion_hotel)
-
-## What I'm working toward
-
-- Building more complete, maintainable full-stack applications.
-- Strengthening my understanding of data structures and algorithms.
-- Writing clearer code and better documentation.
-- Growing a portfolio of useful, well-documented projects.
-
----
-
-<div align="center">
-
-### Let's connect
-
-I'm interested in learning, collaborating, and building useful software.
-
-[Find me on GitHub](https://github.com/Ezzyky)
-
-<sub>A fool praises the 10-step plan; a sage praises the 1-step nap.</sub>
+[Explore all my public repositories](https://github.com/Ezzyky?tab=repositories)
 
 </div>
+
+### Featured missions
+
+- [**MatrixSolver**](https://github.com/Ezzyky/MatrixSolver) — interactive Python matrix calculator with step-by-step linear algebra.
+- [**Gestion Hôtel**](https://github.com/Ezzyky/Gestion_hotel) — PHP hotel management project.
+
+<details>
+<summary>How the universe updates</summary>
+
+The artwork is generated from GitHub's API by [the refresh script](scripts/update_profile.py) and [renderer](scripts/render_profile.js). The [profile-sync workflow](.github/workflows/profile-sync.yml) is scheduled every six hours and can also be run manually.
+
+- **Planets:** shares of language bytes in my own public, non-fork projects (excluding this profile repository). The initial language snapshot uses the last successful GitHub sync.
+- **Moons:** selected public projects, with real repository stars, forks, and primary languages.
+- **Comets:** most recent push timestamps on those repositories.
+- **Orbit log:** commits authored by my GitHub account on the default branches of those projects during the last 182 UTC days; this is a subset of total GitHub contributions.
+- Private repositories are excluded. Decorative background stars are artwork; the displayed star total is calculated from the public projects.
+
+The SVGs use self-contained SMIL animation and show a static view in clients that disable animation.
+
+</details>
