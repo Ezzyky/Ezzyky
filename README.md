@@ -1,37 +1,56 @@
+<!-- PROFILE:START -->
+
 <div align="center">
 
-# Abdellah Ezzyky · My Developer Universe
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/solar-system-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/solar-system-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/solar-system-mobile.svg">
+  <img width="100%" src="assets/solar-system.svg" alt="abdellah ezzyky&apos;s developer universe. Avatar as the sun; languages as planets; selected public projects as moons. PHP 43.7%, Python 30.9%, CSS 25.4%.">
+</picture>
 
-**Frontend & full-stack development · Python · Problem solving**
+<p><em>My languages are the planets. My projects are their moons.</em></p>
 
-<a href="https://github.com/Ezzyky">
-  <img width="100%" src="assets/solar-system.svg" alt="Animated developer solar system: my GitHub avatar as the sun, programming languages as planets, projects as moons, and latest public repository pushes as comets." />
-</a>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/planets-mobile.svg">
+  <img width="100%" src="assets/planets.svg" alt="abdellah ezzyky: 2 public projects, 1 stars, 3 followers. 129 authored public-project commits, 23 active days, and a 6-day longest streak within the last 182 UTC days.">
+</picture>
 
-*I am the sun, my languages are the planets, and my projects are their moons.*
+<p><a href="https://github.com/Ezzyky/MatrixSolver"><strong>MatrixSolver</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Ezzyky/Gestion_hotel"><strong>Gestion_hotel</strong></a></p>
 
-<img width="100%" src="assets/planets.svg" alt="Live public profile and project cards, GitHub language distribution, and a 26-week heatmap of authored commits in my own public repositories." />
-
-[Explore all my public repositories](https://github.com/Ezzyky?tab=repositories)
+<a href="https://github.com/Ezzyky?tab=repositories">All repositories ↗</a>
+&nbsp; · &nbsp;
+<a href="assets/solar-system-static.svg">Still view</a>
 
 </div>
 
-### Featured missions
-
-- [**MatrixSolver**](https://github.com/Ezzyky/MatrixSolver) — interactive Python matrix calculator with step-by-step linear algebra.
-- [**Gestion Hôtel**](https://github.com/Ezzyky/Gestion_hotel) — PHP hotel management project.
-
 <details>
-<summary>How the universe updates</summary>
+<summary>Read the data behind the orbit</summary>
 
-The artwork is generated from GitHub's API by [the refresh script](scripts/update_profile.py) and [renderer](scripts/render_profile.js). The [profile-sync workflow](.github/workflows/profile-sync.yml) is scheduled every six hours and can also be run manually.
+**Snapshot:** 10 DEC 2026. Refreshed automatically every six hours.
 
-- **Planets:** shares of language bytes in my own public, non-fork projects (excluding this profile repository). The initial language snapshot uses the last successful GitHub sync.
-- **Moons:** selected public projects, with real repository stars, forks, and primary languages.
-- **Comets:** most recent push timestamps on those repositories.
-- **Orbit log:** commits authored by my GitHub account on the default branches of those projects during the last 182 UTC days; this is a subset of total GitHub contributions.
-- Private repositories are excluded. Decorative background stars are artwork; the displayed star total is calculated from the public projects.
+**2 public projects · 1 star · 3 followers.**
 
-The SVGs use self-contained SMIL animation and show a static view in clients that disable animation.
+| Project | Primary language | Stars | Latest push (UTC) |
+| --- | --- | ---: | --- |
+| <a href="https://github.com/Ezzyky/MatrixSolver"><strong>MatrixSolver</strong></a> | Python | 1 | 2026-12-07 |
+| <a href="https://github.com/Ezzyky/Gestion_hotel"><strong>Gestion_hotel</strong></a> | PHP | 0 | 2026-12-01 |
+
+| Language | Share of code bytes |
+| --- | ---: |
+| PHP | 43.7% |
+| Python | 30.9% |
+| CSS | 25.4% |
+
+**Orbit log:** 129 authored commits across 23 active days; longest consecutive streak: 6 days.
+
+Activity covers **2026-06-12 through 2026-12-10 UTC**, on the default branches of my own public, non-fork projects. This profile repository is excluded. It is a subset of my GitHub contributions.
+
+The sun is my GitHub avatar. Planets use real language-byte shares; up to four languages appear in the animated scene. Moons represent selected projects with the matching primary language, and comets represent the latest repository pushes. The background stars are decoration; repository star counts come from GitHub.
+
+[Public data snapshot](assets/profile-data.json) · [Refresh workflow](.github/workflows/profile-sync.yml) · [Collector](scripts/update_profile.py) · [Renderer](scripts/render_profile.js)
 
 </details>
+
+<!-- PROFILE:END -->
+

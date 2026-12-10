@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Fetch real public GitHub data and refresh the animated profile SVGs.
 
-Uses only the Python standard library and Node.js (available on GitHub's
-Ubuntu runner). The workflow's automatic GITHUB_TOKEN is optional locally.
+Uses only the Python standard library and Node.js (set up by the workflow).
+The workflow's automatic GITHUB_TOKEN is optional locally.
 A failed API request aborts the refresh instead of publishing false zeros.
 """
 import base64
@@ -10,6 +10,7 @@ import json
 import os
 import re
 import subprocess
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
@@ -49,6 +50,34 @@ def pages(path, **query):
         if len(batch) < 100:
             return
         page += 1
+
+
+def repository_commits(path, **query):
+    """Treat only GitHub's confirmed empty-history response as no commits."""
+    yielded = False
+    try:
+        for commit in pages(path + "/commits", **query):
+            yielded = True
+            yield commit
+    except urllib.error.HTTPError as error:
+        if error.code != 409 or yielded:
+            raise
+        try:
+            payload = json.load(error)
+        except (ValueError, UnicodeDecodeError):
+            raise error
+        message = payload.get("message") if isinstance(payload, dict) else None
+        if isinstance(message, str) and message.strip().rstrip(".").casefold() == "git repository is empty":
+            return
+        raise
+
+
+def utc_day(timestamp):
+    """Bucket an ISO timestamp by UTC day, including explicit UTC offsets."""
+    instant = datetime.fromisoformat(timestamp.replace("Z", "+00:00"))
+    if instant.tzinfo is None:
+        raise ValueError("GitHub commit timestamp is missing its UTC offset")
+    return instant.astimezone(timezone.utc).date().isoformat()
 
 
 def avatar_data(profile):
@@ -97,17 +126,16 @@ def collect():
         path = "/repos/" + user + "/" + urllib.parse.quote(repo["name"], safe="")
         # Language bytes are aggregated across every eligible public project.
         languages.update(get(path + "/languages"))
-        if not repo.get("size"):
-            continue
-        for commit in pages(
-            path + "/commits", author=USER,
+        # Size is measured in KB and does not establish whether history exists.
+        for commit in repository_commits(
+            path, author=USER,
             sha=repo["default_branch"], since=start.isoformat() + "T00:00:00Z"
         ):
             author = commit.get("author") or {}
             if author.get("login", "").casefold() != USER.casefold():
                 continue
             sha = commit.get("sha")
-            day = commit["commit"]["author"]["date"][:10]
+            day = utc_day(commit["commit"]["author"]["date"])
             if sha and sha not in seen and start.isoformat() <= day <= today.isoformat():
                 seen.add(sha)
                 counts[day] += 1
@@ -122,13 +150,29 @@ def collect():
         "languages": dict(languages),
         "counts": dict(counts),
         "asOf": today.isoformat(),
+        "windowStart": start.isoformat(),
+        "windowEnd": today.isoformat(),
+        "collectedAt": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
         "languageLabel": "GitHub language bytes · " + today.isoformat(),
     }
 
 
-if __name__ == "__main__":
+def main():
     data = collect()
     subprocess.run(
         ["node", str(ROOT / "scripts" / "render_profile.js")],
         input=json.dumps(data), text=True, cwd=ROOT, check=True,
     )
+    # Publish a reproducible public snapshot only after rendering succeeds.
+    # The avatar is already embedded in the artwork and need not be duplicated.
+    snapshot = {key: value for key, value in data.items() if key != "avatar"}
+    destination = ROOT / "assets" / "profile-data.json"
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    pending = destination.with_suffix(".json.tmp")
+    pending.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    pending.replace(destination)
+
+
+if __name__ == "__main__":
+    main()
+
