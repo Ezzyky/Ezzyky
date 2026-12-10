@@ -6,17 +6,17 @@
   <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/solar-system-mobile-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/solar-system-static.svg">
   <source media="(max-width: 600px)" srcset="assets/solar-system-mobile.svg">
-  <img width="100%" src="assets/solar-system.svg" alt="abdellah ezzyky&apos;s developer universe. Avatar as the sun; languages as planets; selected public projects as moons. PHP 43.7%, Python 30.9%, CSS 25.4%.">
+  <img width="100%" src="assets/solar-system.svg" alt="abdellah ezzyky&apos;s developer universe. Avatar as the sun; languages as planets; selected public projects as moons. PHP 41.7%, Python 29.5%, CSS 24.3%, HTML 4.6%.">
 </picture>
 
 <p><em>My languages are the planets. My projects are their moons.</em></p>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/planets-mobile.svg">
-  <img width="100%" src="assets/planets.svg" alt="Abdellah Ezzyky, Computer Science student. Faculty of Sciences El Jadida · Université Chouaib Doukkali. Applied Computer Science · 2025–2028. Python Essentials 1 · Cisco. abdellah ezzyky: 2 public projects, 1 star, 3 followers. 129 authored public-project commits, 23 active days, and a 6-day longest streak within the last 182 UTC days.">
+  <img width="100%" src="assets/planets.svg" alt="Abdellah Ezzyky, Computer Science student. Faculty of Sciences El Jadida · Université Chouaib Doukkali. Applied Computer Science · 2025–2028. Python Essentials 1 · Cisco. abdellah ezzyky: 3 public projects, 1 star, 3 followers. 139 authored public-project commits, 24 active days, and a 6-day longest streak within the last 182 UTC days.">
 </picture>
 
-<p><a href="https://github.com/Ezzyky/MatrixSolver"><strong>MatrixSolver</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Ezzyky/Gestion_hotel"><strong>Gestion_hotel</strong></a></p>
+<p><a href="https://github.com/Ezzyky/MatrixSolver"><strong>MatrixSolver</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Ezzyky/dentallab"><strong>dentallab</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Ezzyky/Gestion_hotel"><strong>Gestion_hotel</strong></a></p>
 
 <a href="https://github.com/Ezzyky?tab=repositories">All repositories ↗</a>
 &nbsp; · &nbsp;
@@ -37,22 +37,24 @@
 
 Source: <a href="https://www.linkedin.com/in/abdellah-ezzyky-92b09a326">my LinkedIn profile</a>, public listing checked **10 DEC 2026**. Public search listings can lag LinkedIn edits. This source date is separate from the GitHub refresh.
 
-**GitHub snapshot:** 10 DEC 2026 · 06:50 UTC. Refreshed automatically every six hours.
+**GitHub snapshot:** 10 DEC 2026 · 22:55 UTC. Refreshed automatically every six hours.
 
-**2 public projects · 1 star · 3 followers.**
+**3 public projects · 1 star · 3 followers.**
 
 | Project | Primary language | Stars | Latest push (UTC) |
 | --- | --- | ---: | --- |
-| <a href="https://github.com/Ezzyky/MatrixSolver"><strong>MatrixSolver</strong></a> | Python | 1 | 2026-12-07 |
+| <a href="https://github.com/Ezzyky/MatrixSolver"><strong>MatrixSolver</strong></a> | Python | 1 | 2026-12-10 |
+| <a href="https://github.com/Ezzyky/dentallab"><strong>dentallab</strong></a> | HTML | 0 | 2026-12-10 |
 | <a href="https://github.com/Ezzyky/Gestion_hotel"><strong>Gestion_hotel</strong></a> | PHP | 0 | 2026-12-01 |
 
 | Language | Share of code bytes |
 | --- | ---: |
-| PHP | 43.7% |
-| Python | 30.9% |
-| CSS | 25.4% |
+| PHP | 41.7% |
+| Python | 29.5% |
+| CSS | 24.3% |
+| HTML | 4.6% |
 
-**Orbit log:** 129 authored commits across 23 active days; longest consecutive streak: 6 days.
+**Orbit log:** 139 authored commits across 24 active days; longest consecutive streak: 6 days.
 
 Activity covers **2026-06-12 through 2026-12-10 UTC**, on the default branches of my own public, non-fork projects. This profile repository is excluded. It is a subset of my GitHub contributions.
 

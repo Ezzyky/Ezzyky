@@ -7,6 +7,16 @@
   },
   "repos": [
     {
+      "name": "dentallab",
+      "description": null,
+      "language": "HTML",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "private": false,
+      "fork": false,
+      "pushed_at": "2026-12-10T22:53:11Z"
+    },
+    {
       "name": "Gestion_hotel",
       "description": null,
       "language": "PHP",
@@ -24,15 +34,17 @@
       "forks_count": 0,
       "private": false,
       "fork": false,
-      "pushed_at": "2026-12-07T10:12:16Z"
+      "pushed_at": "2026-12-10T11:08:45Z"
     }
   ],
   "languages": {
+    "HTML": 12297,
     "PHP": 112223,
     "CSS": 65385,
     "Python": 79436
   },
   "counts": {
+    "2026-12-10": 10,
     "2026-12-01": 2,
     "2026-11-28": 1,
     "2026-11-27": 2,
@@ -60,7 +72,7 @@
   "asOf": "2026-12-10",
   "windowStart": "2026-06-12",
   "windowEnd": "2026-12-10",
-  "collectedAt": "2026-12-10T06:50:52Z",
+  "collectedAt": "2026-12-10T22:55:14Z",
   "languageLabel": "GitHub language bytes · 2026-12-10",
   "professionalProfile": {
     "schemaVersion": 1,
