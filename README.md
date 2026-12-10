@@ -1,111 +1,78 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · ezzyky</sub></p>
-<h1>abdellah ezzyky</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>A fool praises the 10-step plan; a sage praises the 1-step nap.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<img src="https://avatars.githubusercontent.com/u/264697935?v=4" width="112" alt="Abdellah Ezzyky" />
 
-<p><a href="https://github.com/ezzyky">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/264697935?u=5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3&amp;v=4" width="180" alt="abdellah ezzyky GitHub avatar" />
-</td>
-</tr>
-</table>
+# Hi, I'm Abdellah Ezzyky 👋
+
+**Developer focused on frontend & full-stack development, Python, and problem solving.**
+
+I enjoy building practical applications, exploring algorithms, and turning what I learn into working software.
+
+[Explore my repositories](https://github.com/Ezzyky?tab=repositories) · [GitHub profile](https://github.com/Ezzyky)
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · PHP · Python · CSS</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>4 repositories · 1 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>137 contributions · 25 active days</p></td>
-</tr>
-</table>
+## About me
 
-<p><sub>A fool praises the 10-step plan; a sage praises the 1-step nap.</sub></p>
+- 💻 Building web applications and command-line tools.
+- 📚 Developing my skills in programming, algorithms, and software design.
+- 🧮 Interested in linear algebra, computational problem solving, and how software works under the hood.
+- 🌱 Learning by building, experimenting, and improving one project at a time.
 
-<h2>Proof at a glance</h2>
+## Technical toolkit
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>4</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>137</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | HTML · CSS |
+| Backend & databases | PHP · SQL |
+| Programming & problem solving | Python · C |
+| Tools & workflow | Git · GitHub · Command line |
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ezzyky"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="abdellah ezzyky GitHub proof metrics" />
-</picture></a>
-</p>
+## Featured projects
 
-<h2>Selected work</h2>
+### [MatrixSolver](https://github.com/Ezzyky/MatrixSolver)
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&repos=ezzyky%2FMatrixSolver&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&repos=ezzyky%2FMatrixSolver&v=recruiter-projects-1&mode=dark" width="100%" alt="abdellah ezzyky selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Ezzyky/MatrixSolver">MatrixSolver</a></h3>
-<p>A CLI matrix calculator that shows its work — Gaussian elimination, arithmetic, and more, one row operation at a time.</p>
-<p><sub>Python · ⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/Ezzyky/MatrixSolver">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+**Python · CLI · Linear algebra**
 
-<table width="100%">
-<tr>
+An interactive matrix calculator designed to explain the mathematics, not just return an answer.
 
-</tr>
-</table>
+- Matrix arithmetic, determinants, inverses, and rank.
+- Step-by-step Gaussian elimination and row operations.
+- Session history and exportable calculation reports.
 
-<h2>Technical toolkit</h2>
+[View project →](https://github.com/Ezzyky/MatrixSolver)
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="abdellah ezzyky technology stack" />
-</picture>
-</p>
+### [Gestion Hôtel](https://github.com/Ezzyky/Gestion_hotel)
 
-<table width="100%">
-<tr>
-<td width="33%" align="center"><strong>PHP</strong><br /><sub>43% of public code</sub></td>
-<td width="33%" align="center"><strong>Python</strong><br /><sub>31% of public code</sub></td>
-<td width="33%" align="center"><strong>CSS</strong><br /><sub>25% of public code</sub></td>
-</tr>
-</table>
+**PHP · CSS · SQL**
 
-<h2>Consistency signal</h2>
+A web-based hotel management project organized around real-world administrative workflows.
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=ezzyky&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F264697935%3Fu%3D5e79c86cdcebdcd8d8ec27541804dfd90b6e26a3%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="abdellah ezzyky contribution activity" />
-</picture>
-</p>
+- Authentication and dashboard.
+- Room, client, and reservation management modules.
+- Database schema and reusable utilities.
 
-<hr />
+[View project →](https://github.com/Ezzyky/Gestion_hotel)
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/ezzyky">GitHub</a></td>
-</tr>
-</table>
+## What I'm working toward
 
-<p align="center"><sub>abdellah ezzyky · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ezzyky">GitSkins</a></sub></p>
+- Building more complete, maintainable full-stack applications.
+- Strengthening my understanding of data structures and algorithms.
+- Writing clearer code and better documentation.
+- Growing a portfolio of useful, well-documented projects.
+
+---
+
+<div align="center">
+
+### Let's connect
+
+I'm interested in learning, collaborating, and building useful software.
+
+[Find me on GitHub](https://github.com/Ezzyky)
+
+<sub>A fool praises the 10-step plan; a sage praises the 1-step nap.</sub>
+
+</div>
