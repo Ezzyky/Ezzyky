@@ -27,7 +27,7 @@
 <details>
 <summary>Read the data behind the orbit</summary>
 
-**Snapshot:** 10 DEC 2026. Refreshed automatically every six hours.
+**Snapshot:** 10 DEC 2026 · 06:38 UTC. Refreshed automatically every six hours.
 
 **2 public projects · 1 star · 3 followers.**
 

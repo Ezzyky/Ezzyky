@@ -1,0 +1,65 @@
+{
+  "user": "Ezzyky",
+  "profile": {
+    "name": "abdellah ezzyky",
+    "bio": "A fool praises the 10-step plan; a sage praises the 1-step nap.\r\n",
+    "followers": 3
+  },
+  "repos": [
+    {
+      "name": "Gestion_hotel",
+      "description": null,
+      "language": "PHP",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "private": false,
+      "fork": false,
+      "pushed_at": "2026-12-01T17:12:50Z"
+    },
+    {
+      "name": "MatrixSolver",
+      "description": "A CLI matrix calculator that shows its work — Gaussian elimination, arithmetic, and more, one row operation at a time.",
+      "language": "Python",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "private": false,
+      "fork": false,
+      "pushed_at": "2026-12-07T10:12:16Z"
+    }
+  ],
+  "languages": {
+    "PHP": 112223,
+    "CSS": 65385,
+    "Python": 79436
+  },
+  "counts": {
+    "2026-12-01": 2,
+    "2026-11-28": 1,
+    "2026-11-27": 2,
+    "2026-11-26": 3,
+    "2026-12-07": 2,
+    "2026-07-24": 1,
+    "2026-07-16": 1,
+    "2026-07-14": 2,
+    "2026-07-13": 2,
+    "2026-07-12": 5,
+    "2026-07-11": 2,
+    "2026-07-09": 3,
+    "2026-07-07": 1,
+    "2026-07-06": 1,
+    "2026-07-05": 5,
+    "2026-07-04": 4,
+    "2026-07-03": 27,
+    "2026-06-29": 1,
+    "2026-06-28": 5,
+    "2026-06-27": 6,
+    "2026-06-26": 12,
+    "2026-06-25": 38,
+    "2026-06-24": 3
+  },
+  "asOf": "2026-12-10",
+  "windowStart": "2026-06-12",
+  "windowEnd": "2026-12-10",
+  "collectedAt": "2026-12-10T06:38:47Z",
+  "languageLabel": "GitHub language bytes · 2026-12-10"
+}
