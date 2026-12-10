@@ -13,12 +13,14 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/planets-mobile.svg">
-  <img width="100%" src="assets/planets.svg" alt="abdellah ezzyky: 2 public projects, 1 stars, 3 followers. 129 authored public-project commits, 23 active days, and a 6-day longest streak within the last 182 UTC days.">
+  <img width="100%" src="assets/planets.svg" alt="Abdellah Ezzyky, Computer Science student. Faculty of Sciences El Jadida · Université Chouaib Doukkali. Applied Computer Science · 2025–2028. Python Essentials 1 · Cisco. abdellah ezzyky: 2 public projects, 1 star, 3 followers. 129 authored public-project commits, 23 active days, and a 6-day longest streak within the last 182 UTC days.">
 </picture>
 
 <p><a href="https://github.com/Ezzyky/MatrixSolver"><strong>MatrixSolver</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Ezzyky/Gestion_hotel"><strong>Gestion_hotel</strong></a></p>
 
 <a href="https://github.com/Ezzyky?tab=repositories">All repositories ↗</a>
+&nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/abdellah-ezzyky-92b09a326">LinkedIn ↗</a>
 &nbsp; · &nbsp;
 <a href="assets/solar-system-static.svg">Still view</a>
 
@@ -27,7 +29,15 @@
 <details>
 <summary>Read the data behind the orbit</summary>
 
-**Snapshot:** 10 DEC 2026 · 06:38 UTC. Refreshed automatically every six hours.
+**Professional profile:** Computer Science student.
+
+**Education:** Faculty of Sciences El Jadida · Université Chouaib Doukkali · Applied Computer Science · 2025–2028.
+
+**Certifications:** Python Essentials 1 · Cisco.
+
+Source: <a href="https://www.linkedin.com/in/abdellah-ezzyky-92b09a326">my LinkedIn profile</a>, public listing checked **10 DEC 2026**. Public search listings can lag LinkedIn edits. This source date is separate from the GitHub refresh.
+
+**GitHub snapshot:** 10 DEC 2026 · 06:38 UTC. Refreshed automatically every six hours.
 
 **2 public projects · 1 star · 3 followers.**
 
@@ -53,4 +63,5 @@ The sun is my GitHub avatar. Planets use real language-byte shares; up to four l
 </details>
 
 <!-- PROFILE:END -->
+
 

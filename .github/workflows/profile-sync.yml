@@ -9,6 +9,7 @@ on:
     paths:
       - "scripts/**"
       - "README.md"
+      - "data/linkedin-profile.json"
       - ".github/workflows/profile-sync.yml"
 
 permissions:
@@ -47,4 +48,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: refresh live solar profile"
           git push
+
 

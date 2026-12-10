@@ -61,5 +61,31 @@
   "windowStart": "2026-06-12",
   "windowEnd": "2026-12-10",
   "collectedAt": "2026-12-10T06:38:47Z",
-  "languageLabel": "GitHub language bytes · 2026-12-10"
+  "languageLabel": "GitHub language bytes · 2026-12-10",
+  "professionalProfile": {
+    "schemaVersion": 1,
+    "profileUrl": "https://www.linkedin.com/in/abdellah-ezzyky-92b09a326",
+    "displayName": "Abdellah Ezzyky",
+    "headline": "Computer Science student",
+    "education": {
+      "institution": "Faculty of Sciences El Jadida",
+      "university": "Université Chouaib Doukkali",
+      "field": "Applied Computer Science",
+      "startYear": 2025,
+      "endYear": 2028
+    },
+    "certifications": [
+      {
+        "name": "Python Essentials 1",
+        "issuer": "Cisco",
+        "issued": "2026-07"
+      }
+    ],
+    "source": {
+      "type": "public_linkedin_index",
+      "url": "https://ma.linkedin.com/in/abdellah-ezzyky-92b09a326",
+      "checkedAt": "2026-12-10T06:46:08Z",
+      "note": "Details observed in the public LinkedIn listing. Search indexing may lag profile edits."
+    }
+  }
 }

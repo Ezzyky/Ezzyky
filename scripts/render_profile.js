@@ -82,6 +82,50 @@ function svg(w, h, title, description, body) {
   return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-labelledby="title desc" font-family="Segoe UI,Arial,Helvetica,sans-serif"><title id="title">${esc(title)}</title><desc id="desc">${esc(description)}</desc>${defs()}${body}</svg>`;
 }
 
+function linkedinProfile(data) {
+  const p = data.professionalProfile;
+  if (!p || p.schemaVersion !== 1) return null;
+  // The collector validates the full schema. Also keep links safe when this
+  // module is used on its own for local previews.
+  const url = new URL(p.profileUrl);
+  if (url.protocol !== "https:" || !["linkedin.com", "www.linkedin.com", "ma.linkedin.com"].includes(url.hostname)
+      || !/^\/in\/[^/]+\/?$/.test(url.pathname) || url.username || url.password) throw new Error("Invalid LinkedIn profile URL");
+  const checked = new Date(p.source?.checkedAt || "");
+  if (!Number.isFinite(checked.getTime())) throw new Error("Invalid LinkedIn source date");
+  const education = p.education || {};
+  const years = [education.startYear, education.endYear].filter(value => value != null).join("–");
+  const school = [education.institution, education.university].map(clean).filter(Boolean).join(" · ");
+  const study = [clean(education.field), years].filter(Boolean).join(" · ");
+  const certificates = (p.certifications || []).map(c => [clean(c.name), clean(c.issuer)].filter(Boolean).join(" · ")).filter(Boolean);
+  return {name: clean(p.displayName) || clean(data.profile?.name) || data.user,
+    headline: clean(p.headline), school, study, certificates, url: p.profileUrl,
+    checked: dateLabel(checked.toISOString()), checkedAt: checked.toISOString()};
+}
+
+function professionalLayout(p, mobile) {
+  const nameLines = mobile ? wrap(p.name, 23, 2) : [short(p.name, 45)];
+  const rows = [];
+  let cursor = (mobile ? 114 : 115) + (nameLines.length - 1) * 32;
+  for (const line of wrap(p.headline, mobile ? 39 : 67, 2)) {
+    rows.push({value: line, y: cursor, size: 20, fill: "#b7c9ed", weight: 600});
+    cursor += 25;
+  }
+  cursor += 3;
+  for (const line of wrap(p.school, mobile ? 45 : 82, 2)) {
+    rows.push({value: line, y: cursor, size: 17, fill: C.muted});
+    cursor += 23;
+  }
+  for (const line of wrap(p.study, mobile ? 45 : 82, 2)) {
+    rows.push({value: line, y: cursor, size: 16, fill: C.muted});
+    cursor += 22;
+  }
+  const badgeY = p.certificates.length ? cursor + 4 : null;
+  if (badgeY != null) cursor += 43;
+  const statsY = cursor + (mobile ? 43 : 30);
+  const checkedY = mobile ? statsY + 59 : statsY;
+  return {nameLines, rows, badgeY, statsY, checkedY, height: checkedY + (mobile ? 23 : 26)};
+}
+
 function model(data) {
   if (!/^[a-z\d](?:[a-z\d-]{0,38})$/i.test(data.user || "")) throw new Error("Invalid GitHub username");
   if (!/^\d{4}-\d{2}-\d{2}$/.test(data.asOf || "")) throw new Error("Missing snapshot date");
@@ -112,7 +156,7 @@ function model(data) {
   const collected = typeof data.collectedAt === "string" ? new Date(data.collectedAt) : null;
   const stamp = collected && Number.isFinite(collected.getTime())
     ? `${dateLabel(collected.toISOString())} · ${collected.toISOString().slice(11, 16)} UTC` : dateLabel(data.asOf);
-  return {data, name, avatar, langs, total, repos, projects, pushes, dates, counts, start, end, stats, stamp,
+  return {data, name, avatar, langs, total, repos, projects, pushes, dates, counts, start, end, stats, stamp, professional: linkedinProfile(data),
     pct: bytes => total ? 100 * bytes / total : 0};
 }
 
@@ -219,6 +263,28 @@ function hero(m, mobile = false, still = false) {
 
 function profilePanel(m, mobile, x, y, w, h) {
   let body = panel(x, y, w, h) + eyebrow(x + 26, y + 34, "01 / THE SUN", mobile ? 13 : 14);
+  if (m.professional) {
+    const p = m.professional, layout = professionalLayout(p, mobile);
+    body += avatar(m, x + w - (mobile ? 64 : 99), y + (mobile ? 66 : 118), mobile ? .68 : 1.02, false);
+    layout.nameLines.forEach((line, i) => { body += text(x + 26, y + 80 + i * 32, line, {size: mobile ? 29 : 32, weight: 700}); });
+    layout.rows.forEach(row => { body += text(x + 26, y + row.y, row.value, {size: row.size, fill: row.fill, weight: row.weight || 400}); });
+    if (layout.badgeY != null) {
+      const badge = short(p.certificates[0], mobile ? 43 : 67), badgeWidth = Math.min(w - (mobile ? 52 : 225), 28 + Array.from(badge).length * 8.5);
+      body += `<rect x="${x + 26}" y="${y + layout.badgeY}" width="${badgeWidth}" height="31" rx="9" fill="#16243b" stroke="#344966"/>`;
+      body += text(x + 40, y + layout.badgeY + 21, badge, {size: 15, fill: "#c1d8f4", weight: 600});
+    }
+    if (mobile) {
+      body += text(x + 26, y + layout.statsY - 31, "GITHUB", {size: 10, fill: C.dim, mono: true, spacing: 1.3});
+      [[m.stats.projects, "PROJECTS"], [m.stats.stars, m.stats.stars === 1 ? "STAR" : "STARS"], [m.stats.followers, "FOLLOWERS"]].forEach(([value, label], i) => {
+        const sx = x + 26 + i * 146;
+        body += text(sx, y + layout.statsY, compact(value), {size: 28, weight: 700, fill: C.gold}) + text(sx, y + layout.statsY + 22, label, {size: 12, fill: C.muted, mono: true, spacing: 1});
+      });
+    } else {
+      body += text(x + 26, y + layout.statsY, `GitHub · ${number(m.stats.projects)} projects · ${number(m.stats.stars)} ${m.stats.stars === 1 ? "star" : "stars"} · ${number(m.stats.followers)} followers`, {size: 16, fill: C.gold});
+    }
+    body += text(mobile ? x + 26 : x + w - 25, y + layout.checkedY, `LinkedIn · checked ${p.checked}`, {size: mobile ? 12 : 13, fill: C.dim, anchor: mobile ? "start" : "end"});
+    return body;
+  }
   if (mobile) {
     body += avatar(m, x + w - 64, y + 66, .68, false);
     const lines = wrap(m.name, 23, 2);
@@ -318,7 +384,7 @@ function activityPanel(m, mobile, x, y, w, h) {
 
 function dashboard(m, mobile = false) {
   const w = mobile ? 480 : 1000, margin = mobile ? 0 : 20, inner = w - 2 * margin;
-  const profileHeight = mobile ? 268 : 194, gap = mobile ? 18 : 20, projectHeight = 217;
+  const profileHeight = m.professional ? professionalLayout(m.professional, mobile).height : (mobile ? 268 : 194), gap = mobile ? 18 : 20, projectHeight = 217;
   const projectHeading = profileHeight + gap, projectY = projectHeading + 46;
   const rows = Math.max(1, Math.ceil(m.projects.length / (mobile ? 1 : 2)));
   const projectsBottom = projectY + rows * projectHeight + (rows - 1) * gap;
@@ -343,7 +409,8 @@ function dashboard(m, mobile = false) {
     body += languagePanel(m, false, margin, lowerY, 398, lowerHeight);
     body += activityPanel(m, false, margin + 418, lowerY, 542, lowerHeight);
   }
-  const description = `${m.name}. ${m.stats.projects} public projects, ${m.stats.stars} stars, ${m.stats.followers} followers. ${m.stats.commits} authored commits across ${m.stats.days} active days; longest streak ${m.stats.longest} days, from ${m.dates[0]} through ${m.dates.at(-1)} UTC, in the default branches of own public non-fork projects excluding the profile repository.`;
+  const professionalDescription = m.professional ? `${m.professional.name}. ${m.professional.headline}. ${m.professional.school}. ${m.professional.study}. ${m.professional.certificates.join("; ")}. Public LinkedIn listing checked ${m.professional.checked}. ` : "";
+  const description = professionalDescription + `${m.name}. ${m.stats.projects} public projects, ${m.stats.stars} stars, ${m.stats.followers} followers. ${m.stats.commits} authored commits across ${m.stats.days} active days; longest streak ${m.stats.longest} days, from ${m.dates[0]} through ${m.dates.at(-1)} UTC, in the default branches of own public non-fork projects excluding the profile repository.`;
   return svg(w, totalHeight, `${m.name} · public GitHub profile`, description, body);
 }
 
@@ -354,9 +421,11 @@ function readme(m) {
   const projectLinks = m.projects.map(link).join(" &nbsp; · &nbsp; ");
   const langAlt = m.langs.map(([lang, bytes]) => `${lang} ${fixed(m.pct(bytes))}%`).join(", ");
   const heroAlt = `${m.name}'s developer universe. Avatar as the sun; languages as planets; selected public projects as moons. ${langAlt}.`;
-  const dashAlt = `${m.name}: ${m.stats.projects} public projects, ${m.stats.stars} stars, ${m.stats.followers} followers. ${m.stats.commits} authored public-project commits, ${m.stats.days} active days, and a ${m.stats.longest}-day longest streak within the last 182 UTC days.`;
+  const professionalAlt = m.professional ? `${m.professional.name}, ${m.professional.headline}. ${m.professional.school}. ${m.professional.study}. ${m.professional.certificates.join("; ")}. ` : "";
+  const dashAlt = professionalAlt + `${m.name}: ${m.stats.projects} public projects, ${m.stats.stars} ${m.stats.stars === 1 ? "star" : "stars"}, ${m.stats.followers} followers. ${m.stats.commits} authored public-project commits, ${m.stats.days} active days, and a ${m.stats.longest}-day longest streak within the last 182 UTC days.`;
   const projectRows = m.projects.map(repo => `| ${link(repo)} | ${cell(repo.language || "—")} | ${number(repo.stargazers_count)} | ${repo.pushed_at ? repo.pushed_at.slice(0, 10) : "—"} |`).join("\n");
   const languageRows = m.langs.map(([lang, bytes]) => `| ${cell(lang)} | ${fixed(m.pct(bytes))}% |`).join("\n");
+  const professionalText = m.professional ? `**Professional profile:** ${esc(m.professional.headline)}.\n\n**Education:** ${esc([m.professional.school, m.professional.study].filter(Boolean).join(" · "))}.\n\n${m.professional.certificates.length ? `**Certifications:** ${m.professional.certificates.map(esc).join("; ")}.\n\n` : ""}Source: <a href="${esc(m.professional.url)}">my LinkedIn profile</a>, public listing checked **${m.professional.checked}**. Public search listings can lag LinkedIn edits. This source date is separate from the GitHub refresh.\n\n` : "";
   return `<div align="center">
 
 <picture>
@@ -377,14 +446,14 @@ function readme(m) {
 
 <a href="${base}?tab=repositories">All repositories ↗</a>
 &nbsp; · &nbsp;
-<a href="assets/solar-system-static.svg">Still view</a>
+${m.professional ? `<a href="${esc(m.professional.url)}">LinkedIn ↗</a>\n&nbsp; · &nbsp;\n` : ""}<a href="assets/solar-system-static.svg">Still view</a>
 
 </div>
 
 <details>
 <summary>Read the data behind the orbit</summary>
 
-**Snapshot:** ${esc(m.stamp)}. Refreshed automatically every six hours.
+${professionalText}**GitHub snapshot:** ${esc(m.stamp)}. Refreshed automatically every six hours.
 
 **${number(m.stats.projects)} public projects · ${number(m.stats.stars)} ${m.stats.stars === 1 ? "star" : "stars"} · ${number(m.stats.followers)} followers.**
 
@@ -438,3 +507,4 @@ if (require.main === module) {
   process.stdout.write(JSON.stringify(result.stats) + "\n");
 }
 module.exports = {renderProfile, updateReadme};
+

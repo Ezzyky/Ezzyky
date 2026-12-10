@@ -21,6 +21,111 @@ USER = os.environ.get("PROFILE_USERNAME", "Ezzyky")
 ROOT = Path(__file__).resolve().parents[1]
 API = "https://api.github.com"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
+LINKEDIN_SLUG = "abdellah-ezzyky-92b09a326"
+
+
+def load_professional_profile(path=None):
+    """Read a separately checked public LinkedIn snapshot, without fetching LinkedIn.
+
+    Its source date belongs to the LinkedIn check, not this GitHub refresh.
+    Whitelisting fields also prevents unrelated JSON data entering public assets.
+    """
+    source_path = Path(path) if path is not None else ROOT / "data" / "linkedin-profile.json"
+    if not source_path.exists():
+        return None
+    if source_path.stat().st_size > 65536:
+        raise ValueError("LinkedIn snapshot exceeds the 64 KiB limit")
+    try:
+        raw = json.loads(source_path.read_text(encoding="utf-8"))
+    except (ValueError, UnicodeDecodeError) as error:
+        raise ValueError("LinkedIn snapshot is not valid UTF-8 JSON") from error
+    if not isinstance(raw, dict) or type(raw.get("schemaVersion")) is not int or raw["schemaVersion"] != 1:
+        raise ValueError("LinkedIn snapshot must use schemaVersion 1")
+
+    def label(value, field, limit=180):
+        if not isinstance(value, str):
+            raise ValueError("LinkedIn " + field + " must be text")
+        value = " ".join(value.split())
+        if not value or len(value) > limit or re.search(r"[\x00-\x1f\x7f]", value):
+            raise ValueError("LinkedIn " + field + " is empty, too long, or contains control characters")
+        return value
+
+    def profile_url(value, field):
+        value = label(value, field, 256)
+        url = urllib.parse.urlparse(value)
+        if (
+            url.scheme != "https"
+            or url.netloc not in {"linkedin.com", "www.linkedin.com", "ma.linkedin.com"}
+            or url.path.rstrip("/") != "/in/" + LINKEDIN_SLUG
+            or url.params or url.query or url.fragment
+        ):
+            raise ValueError("LinkedIn " + field + " must identify the expected public profile")
+        return value
+
+    result = {"schemaVersion": 1, "profileUrl": profile_url(raw.get("profileUrl"), "profileUrl")}
+    for field, limit in (("displayName", 100), ("headline", 180)):
+        if field in raw:
+            result[field] = label(raw[field], field, limit)
+
+    if "education" in raw:
+        education = raw["education"]
+        if not isinstance(education, dict):
+            raise ValueError("LinkedIn education must be an object")
+        selected = {}
+        for field in ("institution", "university", "field"):
+            if field in education:
+                selected[field] = label(education[field], "education." + field)
+        for field in ("startYear", "endYear"):
+            if field in education:
+                year = education[field]
+                if type(year) is not int or not 1900 <= year <= 2200:
+                    raise ValueError("LinkedIn education." + field + " must be a valid year")
+                selected[field] = year
+        if "startYear" in selected and "endYear" in selected and selected["endYear"] < selected["startYear"]:
+            raise ValueError("LinkedIn education years are reversed")
+        if selected:
+            result["education"] = selected
+
+    if "certifications" in raw:
+        certifications = raw["certifications"]
+        if not isinstance(certifications, list) or len(certifications) > 12:
+            raise ValueError("LinkedIn certifications must be a list of at most 12 items")
+        selected = []
+        for item in certifications:
+            if not isinstance(item, dict):
+                raise ValueError("LinkedIn certification must be an object")
+            certificate = {"name": label(item.get("name"), "certification.name", 140)}
+            if "issuer" in item:
+                certificate["issuer"] = label(item["issuer"], "certification.issuer", 120)
+            if "issued" in item:
+                issued = item["issued"]
+                if not isinstance(issued, str) or not re.fullmatch(r"\d{4}-(?:0[1-9]|1[0-2])", issued):
+                    raise ValueError("LinkedIn certification.issued must be YYYY-MM")
+                datetime.strptime(issued, "%Y-%m")
+                certificate["issued"] = issued
+            selected.append(certificate)
+        result["certifications"] = selected
+
+    source = raw.get("source")
+    if not isinstance(source, dict) or source.get("type") != "public_linkedin_index":
+        raise ValueError("LinkedIn source must identify a public_linkedin_index snapshot")
+    checked_at = source.get("checkedAt")
+    if not isinstance(checked_at, str) or len(checked_at) > 40 or "T" not in checked_at:
+        raise ValueError("LinkedIn source.checkedAt must be an ISO timestamp with a timezone")
+    try:
+        instant = datetime.fromisoformat(checked_at.replace("Z", "+00:00"))
+    except ValueError as error:
+        raise ValueError("LinkedIn source.checkedAt is not a valid ISO timestamp") from error
+    if instant.tzinfo is None or instant.utcoffset() is None:
+        raise ValueError("LinkedIn source.checkedAt is missing its timezone")
+    result["source"] = {
+        "type": "public_linkedin_index",
+        "url": profile_url(source.get("url"), "source.url"),
+        "checkedAt": checked_at,
+    }
+    if "note" in source:
+        result["source"]["note"] = label(source["note"], "source.note", 400)
+    return result
 
 
 def get(path, **query):
@@ -109,6 +214,7 @@ def avatar_data(profile):
 
 
 def collect():
+    professional = load_professional_profile()
     today = datetime.now(timezone.utc).date()
     start = today - timedelta(days=181)
     user = urllib.parse.quote(USER, safe="")
@@ -139,7 +245,7 @@ def collect():
             if sha and sha not in seen and start.isoformat() <= day <= today.isoformat():
                 seen.add(sha)
                 counts[day] += 1
-    return {
+    data = {
         "user": USER,
         "profile": {key: profile.get(key) for key in ("name", "bio", "followers")},
         "avatar": avatar_data(profile),
@@ -155,6 +261,9 @@ def collect():
         "collectedAt": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
         "languageLabel": "GitHub language bytes · " + today.isoformat(),
     }
+    if professional is not None:
+        data["professionalProfile"] = professional
+    return data
 
 
 def main():
@@ -175,4 +284,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
