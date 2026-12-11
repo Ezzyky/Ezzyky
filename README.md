@@ -6,7 +6,7 @@
   <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/solar-system-mobile-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/solar-system-static.svg">
   <source media="(max-width: 600px)" srcset="assets/solar-system-mobile.svg">
-  <img width="100%" src="assets/solar-system.svg" alt="abdellah ezzyky&apos;s developer universe. Avatar as the sun; languages as planets; selected public projects as moons. PHP 41.7%, Python 29.5%, CSS 24.3%, HTML 4.6%.">
+  <img width="100%" src="assets/solar-system.svg" alt="abdellah ezzyky&apos;s developer universe. Avatar as the sun; languages as planets; selected public projects as moons. PHP 40.6%, Python 28.8%, CSS 23.7%, HTML 7.0%.">
 </picture>
 
 <p><em>My languages are the planets. My projects are their moons.</em></p>
@@ -37,7 +37,7 @@
 
 Source: <a href="https://www.linkedin.com/in/abdellah-ezzyky-92b09a326">my LinkedIn profile</a>, public listing checked **10 DEC 2026**. Public search listings can lag LinkedIn edits. This source date is separate from the GitHub refresh.
 
-**GitHub snapshot:** 10 DEC 2026 · 22:55 UTC. Refreshed automatically every six hours.
+**GitHub snapshot:** 11 DEC 2026 · 15:15 UTC. Refreshed automatically every six hours.
 
 **3 public projects · 1 star · 3 followers.**
 
@@ -49,14 +49,14 @@ Source: <a href="https://www.linkedin.com/in/abdellah-ezzyky-92b09a326">my Linke
 
 | Language | Share of code bytes |
 | --- | ---: |
-| PHP | 41.7% |
-| Python | 29.5% |
-| CSS | 24.3% |
-| HTML | 4.6% |
+| PHP | 40.6% |
+| Python | 28.8% |
+| CSS | 23.7% |
+| HTML | 7.0% |
 
 **Orbit log:** 139 authored commits across 24 active days; longest consecutive streak: 6 days.
 
-Activity covers **2026-06-12 through 2026-12-10 UTC**, on the default branches of my own public, non-fork projects. This profile repository is excluded. It is a subset of my GitHub contributions.
+Activity covers **2026-06-13 through 2026-12-11 UTC**, on the default branches of my own public, non-fork projects. This profile repository is excluded. It is a subset of my GitHub contributions.
 
 The sun is my GitHub avatar. Planets use real language-byte shares; up to four languages appear in the animated scene. Moons represent selected projects with the matching primary language, and comets represent the latest repository pushes. The background stars are decoration; repository star counts come from GitHub.
 

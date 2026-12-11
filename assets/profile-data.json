@@ -38,7 +38,7 @@
     }
   ],
   "languages": {
-    "HTML": 12297,
+    "HTML": 19224,
     "PHP": 112223,
     "CSS": 65385,
     "Python": 79436
@@ -69,11 +69,11 @@
     "2026-06-25": 38,
     "2026-06-24": 3
   },
-  "asOf": "2026-12-10",
-  "windowStart": "2026-06-12",
-  "windowEnd": "2026-12-10",
-  "collectedAt": "2026-12-10T22:55:14Z",
-  "languageLabel": "GitHub language bytes · 2026-12-10",
+  "asOf": "2026-12-11",
+  "windowStart": "2026-06-13",
+  "windowEnd": "2026-12-11",
+  "collectedAt": "2026-12-11T15:15:30Z",
+  "languageLabel": "GitHub language bytes · 2026-12-11",
   "professionalProfile": {
     "schemaVersion": 1,
     "profileUrl": "https://www.linkedin.com/in/abdellah-ezzyky-92b09a326",
