@@ -37,7 +37,7 @@
 
 Source: <a href="https://www.linkedin.com/in/abdellah-ezzyky-92b09a326">my LinkedIn profile</a>, public listing checked **10 DEC 2026**. Public search listings can lag LinkedIn edits. This source date is separate from the GitHub refresh.
 
-**GitHub snapshot:** 17 DEC 2026 · 05:58 UTC. Refreshed automatically every six hours.
+**GitHub snapshot:** 17 DEC 2026 · 13:16 UTC. Refreshed automatically every six hours.
 
 **3 public projects · 1 star · 3 followers.**
 
