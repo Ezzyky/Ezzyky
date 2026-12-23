@@ -13,7 +13,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/planets-mobile.svg">
-  <img width="100%" src="assets/planets.svg" alt="Abdellah Ezzyky, Computer Science student. Faculty of Sciences El Jadida · Université Chouaib Doukkali. Applied Computer Science · 2025–2028. Python Essentials 1 · Cisco. abdellah ezzyky: 3 public projects, 1 star, 3 followers. 139 authored public-project commits, 24 active days, and a 6-day longest streak within the last 182 UTC days.">
+  <img width="100%" src="assets/planets.svg" alt="Abdellah Ezzyky, Computer Science student. Faculty of Sciences El Jadida · Université Chouaib Doukkali. Applied Computer Science · 2025–2028. Python Essentials 1 · Cisco. abdellah ezzyky: 3 public projects, 1 star, 3 followers. 136 authored public-project commits, 23 active days, and a 5-day longest streak within the last 182 UTC days.">
 </picture>
 
 <p><a href="https://github.com/Ezzyky/MatrixSolver"><strong>MatrixSolver</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Ezzyky/dentallab"><strong>dentallab</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Ezzyky/Gestion_hotel"><strong>Gestion_hotel</strong></a></p>
@@ -37,7 +37,7 @@
 
 Source: <a href="https://www.linkedin.com/in/abdellah-ezzyky-92b09a326">my LinkedIn profile</a>, public listing checked **10 DEC 2026**. Public search listings can lag LinkedIn edits. This source date is separate from the GitHub refresh.
 
-**GitHub snapshot:** 22 DEC 2026 · 23:12 UTC. Refreshed automatically every six hours.
+**GitHub snapshot:** 23 DEC 2026 · 06:08 UTC. Refreshed automatically every six hours.
 
 **3 public projects · 1 star · 3 followers.**
 
@@ -54,9 +54,9 @@ Source: <a href="https://www.linkedin.com/in/abdellah-ezzyky-92b09a326">my Linke
 | CSS | 23.7% |
 | HTML | 7.0% |
 
-**Orbit log:** 139 authored commits across 24 active days; longest consecutive streak: 6 days.
+**Orbit log:** 136 authored commits across 23 active days; longest consecutive streak: 5 days.
 
-Activity covers **2026-06-24 through 2026-12-22 UTC**, on the default branches of my own public, non-fork projects. This profile repository is excluded. It is a subset of my GitHub contributions.
+Activity covers **2026-06-25 through 2026-12-23 UTC**, on the default branches of my own public, non-fork projects. This profile repository is excluded. It is a subset of my GitHub contributions.
 
 The sun is my GitHub avatar. Planets use real language-byte shares; up to four languages appear in the animated scene. Moons represent selected projects with the matching primary language, and comets represent the latest repository pushes. The background stars are decoration; repository star counts come from GitHub.
 
