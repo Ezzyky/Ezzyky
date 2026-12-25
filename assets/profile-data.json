@@ -64,14 +64,13 @@
     "2026-07-03": 27,
     "2026-06-29": 1,
     "2026-06-28": 5,
-    "2026-06-27": 6,
-    "2026-06-26": 12
+    "2026-06-27": 6
   },
-  "asOf": "2026-12-24",
-  "windowStart": "2026-06-26",
-  "windowEnd": "2026-12-24",
-  "collectedAt": "2026-12-24T22:59:52Z",
-  "languageLabel": "GitHub language bytes · 2026-12-24",
+  "asOf": "2026-12-25",
+  "windowStart": "2026-06-27",
+  "windowEnd": "2026-12-25",
+  "collectedAt": "2026-12-25T06:12:55Z",
+  "languageLabel": "GitHub language bytes · 2026-12-25",
   "professionalProfile": {
     "schemaVersion": 1,
     "profileUrl": "https://www.linkedin.com/in/abdellah-ezzyky-92b09a326",
